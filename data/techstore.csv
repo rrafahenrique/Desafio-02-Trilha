@@ -1,0 +1,1352 @@
+ID_Pedido,Data,Categoria,Produto,Quantidade,Preco_Unitario,Desconto_Pct,Valor_Total,Custo_Total,Lucro,Canal_Venda,Regiao,Forma_Pagamento
+PED13902,2025-01-01,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED13906,2025-01-01,Monitores,"Monitor Dell UltraSharp 24""",1,"1439,2",20,"1439,2",1350,"89,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED13917,2025-01-01,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,PIX
+PED13923,2025-01-01,Acessórios,Headset HyperX Cloud,2,"359,2",20,"718,4",580,"138,4",Site Próprio,Sul,PIX
+PED13939,2025-01-02,Tablets,iPad Air,1,"5219,1",10,"5219,1",4700,"519,1",Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED13950,2025-01-02,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED13965,2025-01-03,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Norte,PIX
+PED14035,2025-01-04,Notebooks,Notebook Dell Inspiron 15,1,"3324,05",5,"3324,05",2800,"524,05",Site Próprio,Sudeste,PIX
+PED14059,2025-01-05,Acessórios,Headset HyperX Cloud,2,449,0,898,580,318,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED14094,2025-01-06,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED14121,2025-01-07,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED14122,2025-01-07,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED14149,2025-01-07,Smartphones,Xiaomi Redmi Note 13,1,"1709,05",5,"1709,05",1350,"359,05",Site Próprio,Centro-Oeste,PIX
+PED14157,2025-01-08,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Sudeste,PIX
+PED14166,2025-01-08,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sudeste,Boleto
+PED14169,2025-01-08,Notebooks,MacBook Air M2,1,"7649,15",15,"7649,15",7200,"449,15",Marketplace (Mercado Livre),Norte,Boleto
+PED14182,2025-01-08,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - RJ,Sudeste,PIX
+PED14187,2025-01-08,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Norte,Boleto
+PED14190,2025-01-08,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED14200,2025-01-09,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Loja Física - SP,Sudeste,PIX
+PED14202,2025-01-09,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED14220,2025-01-09,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED14228,2025-01-10,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED14230,2025-01-10,Notebooks,MacBook Air M2,2,"8549,05",5,"17098,1",14400,"2698,1",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED14242,2025-01-10,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED14247,2025-01-10,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Loja Física - SP,Norte,Cartão de Crédito
+PED14274,2025-01-11,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Nordeste,Cartão de Crédito
+PED14309,2025-01-11,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED14336,2025-01-12,Smartphones,Samsung Galaxy S24,3,"3869,1",10,"11607,3",10200,"1407,3",Site Próprio,Nordeste,PIX
+PED14340,2025-01-12,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sul,Boleto
+PED14342,2025-01-12,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Boleto
+PED14344,2025-01-12,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Sudeste,PIX
+PED14373,2025-01-13,Notebooks,Notebook Dell Inspiron 15,1,"2799,2",20,"2799,2",2800,"-0,8",Marketplace (Amazon),Nordeste,Boleto
+PED14406,2025-01-14,Monitores,"Monitor Samsung Curvo 32""",1,"2754,05",5,"2754,05",2200,"554,05",Marketplace (Mercado Livre),Nordeste,PIX
+PED14451,2025-01-16,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED14458,2025-01-16,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED14462,2025-01-16,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Site Próprio,Centro-Oeste,PIX
+PED14470,2025-01-16,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Site Próprio,Sul,PIX
+PED14514,2025-01-18,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,Cartão de Crédito
+PED14529,2025-01-18,Acessórios,Teclado Mecânico HyperX,2,"679,15",15,"1358,3",1040,"318,3",Site Próprio,Sudeste,Boleto
+PED14535,2025-01-18,Monitores,"Monitor Samsung Curvo 32""",2,2899,0,5798,4400,1398,Site Próprio,Sudeste,PIX
+PED14548,2025-01-19,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Cartão de Crédito
+PED14570,2025-01-19,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sudeste,PIX
+PED14580,2025-01-20,Monitores,"Monitor LG 27"" 4K",1,"1869,15",15,"1869,15",1650,"219,15",Site Próprio,Sul,Boleto
+PED14597,2025-01-20,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Sudeste,Cartão de Crédito
+PED14639,2025-01-21,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,Cartão de Crédito
+PED14642,2025-01-21,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sudeste,PIX
+PED14646,2025-01-22,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED14666,2025-01-22,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED14668,2025-01-22,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED14689,2025-01-23,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - RJ,Centro-Oeste,Cartão de Crédito
+PED14690,2025-01-23,Acessórios,Headset HyperX Cloud,1,"359,2",20,"359,2",290,"69,2",Site Próprio,Centro-Oeste,PIX
+PED14707,2025-01-23,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED14708,2025-01-23,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED14717,2025-01-24,Notebooks,Notebook Lenovo IdeaPad 3,1,"2464,15",15,"2464,15",2300,"164,15",Site Próprio,Nordeste,Cartão de Crédito
+PED14745,2025-01-24,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - SP,Nordeste,PIX
+PED14752,2025-01-25,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - SP,Sul,Cartão de Crédito
+PED14757,2025-01-25,Smartphones,iPhone 15,1,"4674,15",15,"4674,15",4500,"174,15",Marketplace (Amazon),Norte,Cartão de Crédito
+PED14763,2025-01-25,Notebooks,MacBook Air M2,3,8999,0,26997,21600,5397,Site Próprio,Sudeste,Cartão de Crédito
+PED14784,2025-01-25,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Loja Física - SP,Sudeste,Cartão de Crédito
+PED14795,2025-01-26,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sul,PIX
+PED14814,2025-01-26,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Centro-Oeste,PIX
+PED14818,2025-01-26,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Nordeste,Cartão de Débito
+PED14845,2025-01-27,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Nordeste,PIX
+PED14851,2025-01-27,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED14852,2025-01-27,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED14885,2025-01-28,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED14901,2025-01-29,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Loja Física - SP,Sul,Cartão de Crédito
+PED14903,2025-01-29,Smartphones,Motorola Edge 50,1,"1999,2",20,"1999,2",1900,"99,2",Site Próprio,Nordeste,PIX
+PED14904,2025-01-29,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED14983,2025-01-31,Notebooks,MacBook Air M2,1,"7649,15",15,"7649,15",7200,"449,15",Marketplace (Amazon),Sudeste,PIX
+PED14990,2025-01-31,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED14992,2025-01-31,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,Cartão de Débito
+PED14994,2025-01-31,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED15036,2025-02-01,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sudeste,Cartão de Crédito
+PED15041,2025-02-01,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Amazon),Sudeste,PIX
+PED15101,2025-02-03,Monitores,"Monitor Samsung Curvo 32""",1,"2754,05",5,"2754,05",2200,"554,05",Site Próprio,Sudeste,Cartão de Crédito
+PED15116,2025-02-03,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED15122,2025-02-03,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED15134,2025-02-04,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sul,Boleto
+PED15139,2025-02-04,Tablets,Samsung Galaxy Tab S9,2,"4274,05",5,"8548,1",7000,"1548,1",Site Próprio,Centro-Oeste,PIX
+PED15149,2025-02-04,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Site Próprio,Sudeste,Cartão de Crédito
+PED15156,2025-02-04,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Crédito
+PED15166,2025-02-04,Acessórios,Teclado Mecânico HyperX,2,799,0,1598,1040,558,Site Próprio,Norte,Cartão de Débito
+PED15173,2025-02-04,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED15184,2025-02-05,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED15200,2025-02-05,Tablets,Xiaomi Pad 6,1,"1954,15",15,"1954,15",1750,"204,15",Site Próprio,Nordeste,PIX
+PED15202,2025-02-05,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Centro-Oeste,Cartão de Débito
+PED15211,2025-02-05,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED15219,2025-02-06,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,Boleto
+PED15220,2025-02-06,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,PIX
+PED15221,2025-02-06,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED15226,2025-02-06,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED15305,2025-02-07,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED15328,2025-02-08,Smartphones,iPhone 15,1,"5224,05",5,"5224,05",4500,"724,05",Site Próprio,Norte,Cartão de Crédito
+PED15333,2025-02-08,Notebooks,Notebook Dell Inspiron 15,1,"2799,2",20,"2799,2",2800,"-0,8",Loja Física - SP,Sudeste,PIX
+PED15342,2025-02-08,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED15395,2025-02-09,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Marketplace (Mercado Livre),Sul,PIX
+PED15437,2025-02-11,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Loja Física - SP,Sul,Cartão de Crédito
+PED15457,2025-02-11,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Sul,Cartão de Crédito
+PED15467,2025-02-11,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Amazon),Norte,Boleto
+PED15501,2025-02-12,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED15502,2025-02-12,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Sudeste,Cartão de Crédito
+PED15524,2025-02-13,Smartphones,Motorola Edge 50,1,"2249,1",10,"2249,1",1900,"349,1",Marketplace (Mercado Livre),Sudeste,PIX
+PED15533,2025-02-13,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - SP,Sul,Cartão de Crédito
+PED15596,2025-02-15,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED15639,2025-02-15,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sul,Boleto
+PED15641,2025-02-15,Notebooks,Notebook Lenovo IdeaPad 3,1,"2754,05",5,"2754,05",2300,"454,05",Loja Física - SP,Nordeste,Cartão de Crédito
+PED15648,2025-02-16,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Sudeste,Cartão de Crédito
+PED15654,2025-02-16,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,PIX
+PED15655,2025-02-16,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED15663,2025-02-16,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Débito
+PED15666,2025-02-16,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED15668,2025-02-16,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED15674,2025-02-16,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Cartão de Crédito
+PED15680,2025-02-17,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED15686,2025-02-17,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED15689,2025-02-17,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - SP,Sul,PIX
+PED15707,2025-02-17,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Nordeste,Cartão de Crédito
+PED15733,2025-02-18,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED15763,2025-02-19,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED15815,2025-02-20,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Marketplace (Mercado Livre),Sul,Boleto
+PED15825,2025-02-20,Notebooks,MacBook Air M2,2,8999,0,17998,14400,3598,Site Próprio,Sudeste,Cartão de Crédito
+PED15839,2025-02-21,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Nordeste,PIX
+PED15860,2025-02-21,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - SP,Nordeste,Cartão de Crédito
+PED15866,2025-02-21,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED15880,2025-02-21,Notebooks,Notebook Acer Aspire 5,1,"2559,2",20,"2559,2",2500,"59,2",Marketplace (Mercado Livre),Sudeste,Boleto
+PED15881,2025-02-21,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Mercado Livre),Sudeste,Boleto
+PED15884,2025-02-21,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Marketplace (Mercado Livre),Sudeste,PIX
+PED16025,2025-02-25,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sul,Cartão de Crédito
+PED16073,2025-02-26,Tablets,iPad Air,1,"4929,15",15,"4929,15",4700,"229,15",Site Próprio,Sul,Cartão de Crédito
+PED16109,2025-02-27,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Site Próprio,Nordeste,Boleto
+PED16113,2025-02-27,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED16120,2025-02-27,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED16129,2025-02-28,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED16135,2025-02-28,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Marketplace (Mercado Livre),Sudeste,PIX
+PED16139,2025-02-28,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16149,2025-02-28,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sul,Cartão de Crédito
+PED16152,2025-02-28,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,PIX
+PED16165,2025-02-28,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Nordeste,Cartão de Débito
+PED16170,2025-02-28,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - SP,Sudeste,Cartão de Crédito
+PED16180,2025-03-01,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Sudeste,Boleto
+PED16188,2025-03-01,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16189,2025-03-01,Smartphones,Motorola Edge 50,1,"2374,05",5,"2374,05",1900,"474,05",Site Próprio,Norte,Cartão de Crédito
+PED16207,2025-03-01,Monitores,"Monitor Samsung Curvo 32""",2,2899,0,5798,4400,1398,Site Próprio,Sudeste,Cartão de Crédito
+PED16212,2025-03-01,Notebooks,Notebook Dell Inspiron 15,3,3499,0,10497,8400,2097,Site Próprio,Sul,Cartão de Crédito
+PED16215,2025-03-01,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED16224,2025-03-01,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Cartão de Débito
+PED16225,2025-03-01,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED16238,2025-03-01,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sudeste,PIX
+PED16254,2025-03-02,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - RJ,Nordeste,Cartão de Crédito
+PED16269,2025-03-02,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,Cartão de Crédito
+PED16292,2025-03-03,Smartphones,Xiaomi Redmi Note 13,1,"1529,15",15,"1529,15",1350,"179,15",Loja Física - SP,Sudeste,Cartão de Crédito
+PED16309,2025-03-03,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sudeste,PIX
+PED16329,2025-03-03,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Norte,Cartão de Crédito
+PED16333,2025-03-03,Notebooks,Notebook Dell Inspiron 15,1,"3324,05",5,"3324,05",2800,"524,05",Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED16378,2025-03-04,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED16380,2025-03-04,Acessórios,Webcam Logitech C920,1,"449,1",10,"449,1",320,"129,1",Site Próprio,Sul,PIX
+PED16396,2025-03-05,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sul,Boleto
+PED16400,2025-03-05,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Centro-Oeste,PIX
+PED16423,2025-03-05,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Boleto
+PED16425,2025-03-05,Notebooks,Notebook Acer Aspire 5,1,"2559,2",20,"2559,2",2500,"59,2",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED16428,2025-03-05,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16454,2025-03-06,Monitores,"Monitor Samsung Curvo 32""",1,"2319,2",20,"2319,2",2200,"119,2",Loja Física - SP,Sudeste,PIX
+PED16461,2025-03-06,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16482,2025-03-06,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED16484,2025-03-06,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED16503,2025-03-07,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sul,Boleto
+PED16527,2025-03-07,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED16529,2025-03-07,Smartphones,Xiaomi Redmi Note 13,2,1799,0,3598,2700,898,Marketplace (Amazon),Sudeste,Boleto
+PED16535,2025-03-07,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Marketplace (Amazon),Sudeste,Cartão de Débito
+PED16552,2025-03-08,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED16563,2025-03-08,Smartphones,iPhone 15,2,5499,0,10998,9000,1998,Marketplace (Mercado Livre),Sudeste,PIX
+PED16581,2025-03-08,Smartphones,Samsung Galaxy S24,1,"3654,15",15,"3654,15",3400,"254,15",Site Próprio,Sudeste,Cartão de Crédito
+PED16595,2025-03-08,Tablets,iPad Air,1,"4639,2",20,"4639,2",4700,"-60,8",Site Próprio,Sudeste,Boleto
+PED16605,2025-03-08,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,PIX
+PED16633,2025-03-09,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16635,2025-03-09,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Nordeste,PIX
+PED16647,2025-03-09,Tablets,Xiaomi Pad 6,2,"1839,2",20,"3678,4",3500,"178,4",Site Próprio,Sudeste,Cartão de Crédito
+PED16657,2025-03-09,Smartphones,Motorola Edge 50,1,"1999,2",20,"1999,2",1900,"99,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED16673,2025-03-10,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED16690,2025-03-10,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16700,2025-03-10,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sudeste,PIX
+PED16746,2025-03-11,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Site Próprio,Sudeste,Boleto
+PED16747,2025-03-11,Notebooks,Notebook Dell Inspiron 15,1,"3149,1",10,"3149,1",2800,"349,1",Site Próprio,Sudeste,Boleto
+PED16770,2025-03-12,Monitores,"Monitor LG 27"" 4K",1,"2089,05",5,"2089,05",1650,"439,05",Marketplace (Mercado Livre),Sul,PIX
+PED16780,2025-03-12,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED16825,2025-03-13,Monitores,"Monitor Dell UltraSharp 24""",1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Amazon),Sul,Cartão de Crédito
+PED16827,2025-03-13,Smartphones,iPhone 15,1,"4399,2",20,"4399,2",4500,"-100,8",Site Próprio,Nordeste,Cartão de Crédito
+PED16831,2025-03-13,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,PIX
+PED16848,2025-03-14,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16864,2025-03-14,Acessórios,Headset HyperX Cloud,1,"359,2",20,"359,2",290,"69,2",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED16873,2025-03-14,Notebooks,Notebook Acer Aspire 5,1,"2559,2",20,"2559,2",2500,"59,2",Site Próprio,Sudeste,PIX
+PED16880,2025-03-14,Tablets,Samsung Galaxy Tab S9,1,"4049,1",10,"4049,1",3500,"549,1",Site Próprio,Sul,Cartão de Crédito
+PED16888,2025-03-14,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,PIX
+PED16936,2025-03-15,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED16945,2025-03-15,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED16978,2025-03-16,Tablets,Xiaomi Pad 6,2,"1839,2",20,"3678,4",3500,"178,4",Site Próprio,Sudeste,PIX
+PED16984,2025-03-16,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED17013,2025-03-17,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED17030,2025-03-17,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED17043,2025-03-17,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sul,PIX
+PED17071,2025-03-18,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Sul,Cartão de Crédito
+PED17101,2025-03-19,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED17103,2025-03-19,Smartphones,iPhone 15,2,"4399,2",20,"8798,4",9000,"-201,6",Marketplace (Mercado Livre),Nordeste,PIX
+PED17108,2025-03-19,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - SP,Sul,Cartão de Crédito
+PED17118,2025-03-19,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Site Próprio,Sudeste,PIX
+PED17133,2025-03-19,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED17175,2025-03-20,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Cartão de Crédito
+PED17221,2025-03-21,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - RJ,Centro-Oeste,Boleto
+PED17222,2025-03-21,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Nordeste,Cartão de Débito
+PED17230,2025-03-21,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Centro-Oeste,PIX
+PED17278,2025-03-22,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Sul,PIX
+PED17303,2025-03-23,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Sudeste,Boleto
+PED17304,2025-03-23,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,Boleto
+PED17306,2025-03-23,Smartphones,Samsung Galaxy S24,1,"3654,15",15,"3654,15",3400,"254,15",Site Próprio,Sudeste,Cartão de Débito
+PED17318,2025-03-23,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED17337,2025-03-23,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sul,Cartão de Crédito
+PED17342,2025-03-24,Notebooks,MacBook Air M2,1,"7199,2",20,"7199,2",7200,"-0,8",Loja Física - SP,Sul,Cartão de Crédito
+PED17396,2025-03-25,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Nordeste,Boleto
+PED17406,2025-03-25,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Loja Física - SP,Sudeste,PIX
+PED17423,2025-03-25,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sul,Cartão de Débito
+PED17432,2025-03-25,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Cartão de Débito
+PED17475,2025-03-26,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Cartão de Crédito
+PED17476,2025-03-26,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED17500,2025-03-27,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Nordeste,Cartão de Crédito
+PED17506,2025-03-27,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED17516,2025-03-27,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Norte,Cartão de Débito
+PED17572,2025-03-28,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Norte,Cartão de Crédito
+PED17641,2025-03-29,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - RJ,Sudeste,Boleto
+PED17668,2025-03-29,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sul,Cartão de Crédito
+PED17669,2025-03-29,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Site Próprio,Centro-Oeste,Cartão de Débito
+PED17722,2025-03-31,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Marketplace (Mercado Livre),Nordeste,PIX
+PED17727,2025-03-31,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED17744,2025-03-31,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Sudeste,Cartão de Crédito
+PED17746,2025-03-31,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,PIX
+PED17793,2025-04-01,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Site Próprio,Sul,PIX
+PED17794,2025-04-01,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,PIX
+PED17795,2025-04-01,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Nordeste,Boleto
+PED17800,2025-04-02,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Marketplace (Mercado Livre),Centro-Oeste,PIX
+PED17801,2025-04-02,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Site Próprio,Sudeste,Cartão de Crédito
+PED17840,2025-04-02,Smartphones,Xiaomi Redmi Note 13,1,"1439,2",20,"1439,2",1350,"89,2",Site Próprio,Sudeste,PIX
+PED17894,2025-04-04,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sul,Cartão de Crédito
+PED17909,2025-04-04,Acessórios,Fone Sony WH-1000XM5,1,"2249,1",10,"2249,1",1800,"449,1",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED17913,2025-04-04,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED17917,2025-04-04,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED17925,2025-04-04,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED17938,2025-04-04,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED17975,2025-04-05,Acessórios,Webcam Logitech C920,1,"424,15",15,"424,15",320,"104,15",Site Próprio,Sudeste,Cartão de Crédito
+PED17982,2025-04-05,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - RJ,Norte,PIX
+PED17998,2025-04-05,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,PIX
+PED18120,2025-04-08,Smartphones,Xiaomi Redmi Note 13,2,"1439,2",20,"2878,4",2700,"178,4",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED18133,2025-04-08,Monitores,"Monitor LG 27"" 4K",1,"1869,15",15,"1869,15",1650,"219,15",Loja Física - RJ,Sudeste,Boleto
+PED18140,2025-04-08,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sul,Boleto
+PED18165,2025-04-08,Tablets,Samsung Galaxy Tab S9,1,"3824,15",15,"3824,15",3500,"324,15",Loja Física - RJ,Sudeste,PIX
+PED18172,2025-04-09,Smartphones,iPhone 15,1,"4399,2",20,"4399,2",4500,"-100,8",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED18179,2025-04-09,Notebooks,MacBook Air M2,1,"7199,2",20,"7199,2",7200,"-0,8",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED18195,2025-04-09,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Sudeste,Cartão de Crédito
+PED18224,2025-04-10,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED18226,2025-04-10,Notebooks,MacBook Air M2,1,"7199,2",20,"7199,2",7200,"-0,8",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED18228,2025-04-10,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED18238,2025-04-10,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Norte,PIX
+PED18241,2025-04-10,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Norte,Cartão de Débito
+PED18280,2025-04-11,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Loja Física - SP,Sul,PIX
+PED18283,2025-04-11,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Sudeste,PIX
+PED18286,2025-04-11,Tablets,Samsung Galaxy Tab S9,1,"4049,1",10,"4049,1",3500,"549,1",Loja Física - RJ,Nordeste,Cartão de Crédito
+PED18294,2025-04-11,Monitores,"Monitor LG 27"" 4K",3,2199,0,6597,4950,1647,Loja Física - RJ,Sudeste,Cartão de Débito
+PED18311,2025-04-11,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED18332,2025-04-12,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED18338,2025-04-12,Acessórios,Teclado Mecânico HyperX,1,"759,05",5,"759,05",520,"239,05",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED18342,2025-04-12,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sudeste,PIX
+PED18355,2025-04-12,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Nordeste,PIX
+PED18356,2025-04-12,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED18363,2025-04-12,Acessórios,Fone Sony WH-1000XM5,1,"2374,05",5,"2374,05",1800,"574,05",Marketplace (Amazon),Sudeste,PIX
+PED18371,2025-04-12,Smartphones,Samsung Galaxy S24,2,"3654,15",15,"7308,3",6800,"508,3",Site Próprio,Sul,Cartão de Crédito
+PED18374,2025-04-12,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - SP,Sudeste,Cartão de Crédito
+PED18384,2025-04-13,Acessórios,Fone Sony WH-1000XM5,1,"1999,2",20,"1999,2",1800,"199,2",Site Próprio,Nordeste,PIX
+PED18408,2025-04-13,Smartphones,Motorola Edge 50,1,"2374,05",5,"2374,05",1900,"474,05",Site Próprio,Nordeste,Cartão de Crédito
+PED18460,2025-04-14,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED18484,2025-04-15,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Site Próprio,Nordeste,Cartão de Crédito
+PED18488,2025-04-15,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Sudeste,Cartão de Crédito
+PED18501,2025-04-15,Acessórios,Headset HyperX Cloud,1,"359,2",20,"359,2",290,"69,2",Site Próprio,Sul,Cartão de Crédito
+PED18511,2025-04-15,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Amazon),Sudeste,PIX
+PED18514,2025-04-15,Notebooks,MacBook Air M2,1,"7199,2",20,"7199,2",7200,"-0,8",Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED18519,2025-04-15,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sul,PIX
+PED18640,2025-04-18,Notebooks,Notebook Acer Aspire 5,1,"3039,05",5,"3039,05",2500,"539,05",Loja Física - SP,Sudeste,Cartão de Crédito
+PED18652,2025-04-18,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Nordeste,Cartão de Crédito
+PED18671,2025-04-18,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Boleto
+PED18689,2025-04-18,Notebooks,Notebook Dell Inspiron 15,1,"3149,1",10,"3149,1",2800,"349,1",Site Próprio,Nordeste,Boleto
+PED18705,2025-04-19,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Loja Física - RJ,Sul,Cartão de Crédito
+PED18714,2025-04-19,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - RJ,Sudeste,PIX
+PED18724,2025-04-19,Notebooks,MacBook Air M2,2,8999,0,17998,14400,3598,Site Próprio,Sudeste,Cartão de Crédito
+PED18726,2025-04-19,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED18730,2025-04-19,Acessórios,Mouse Logitech MX Master,1,"569,05",5,"569,05",380,"189,05",Site Próprio,Sul,PIX
+PED18764,2025-04-20,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Cartão de Crédito
+PED18779,2025-04-20,Smartphones,Xiaomi Redmi Note 13,1,"1439,2",20,"1439,2",1350,"89,2",Site Próprio,Sul,Cartão de Crédito
+PED18835,2025-04-21,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Boleto
+PED18836,2025-04-21,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,Boleto
+PED18846,2025-04-21,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Loja Física - SP,Sudeste,PIX
+PED18847,2025-04-21,Acessórios,Headset HyperX Cloud,1,"404,1",10,"404,1",290,"114,1",Site Próprio,Sudeste,Cartão de Crédito
+PED18858,2025-04-22,Smartphones,Motorola Edge 50,1,"1999,2",20,"1999,2",1900,"99,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED18869,2025-04-22,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,PIX
+PED18874,2025-04-22,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED18880,2025-04-22,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED18887,2025-04-22,Smartphones,Xiaomi Redmi Note 13,2,1799,0,3598,2700,898,Site Próprio,Sudeste,Cartão de Crédito
+PED18891,2025-04-22,Acessórios,Webcam Logitech C920,1,"449,1",10,"449,1",320,"129,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED18896,2025-04-23,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - RJ,Sul,Cartão de Crédito
+PED18901,2025-04-23,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED18909,2025-04-23,Notebooks,Notebook Dell Inspiron 15,1,"2799,2",20,"2799,2",2800,"-0,8",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED18911,2025-04-23,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Nordeste,Cartão de Crédito
+PED18920,2025-04-23,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED18945,2025-04-24,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED18961,2025-04-24,Acessórios,Mouse Logitech MX Master,1,"539,1",10,"539,1",380,"159,1",Loja Física - RJ,Norte,Cartão de Crédito
+PED18971,2025-04-24,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sul,Cartão de Débito
+PED18973,2025-04-24,Tablets,Xiaomi Pad 6,3,"2184,05",5,"6552,15",5250,"1302,15",Site Próprio,Sudeste,Cartão de Crédito
+PED18979,2025-04-24,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Nordeste,Boleto
+PED18987,2025-04-24,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Site Próprio,Sul,Cartão de Crédito
+PED19057,2025-04-26,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Centro-Oeste,PIX
+PED19085,2025-04-26,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - SP,Sul,Cartão de Crédito
+PED19092,2025-04-26,Smartphones,Xiaomi Redmi Note 13,1,"1709,05",5,"1709,05",1350,"359,05",Site Próprio,Centro-Oeste,PIX
+PED19098,2025-04-26,Smartphones,Xiaomi Redmi Note 13,2,1799,0,3598,2700,898,Loja Física - RJ,Nordeste,Cartão de Crédito
+PED19099,2025-04-26,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED19113,2025-04-26,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Centro-Oeste,Boleto
+PED19126,2025-04-27,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED19129,2025-04-27,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED19133,2025-04-27,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,Boleto
+PED19135,2025-04-27,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED19153,2025-04-27,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED19163,2025-04-28,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED19166,2025-04-28,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Loja Física - SP,Nordeste,PIX
+PED19173,2025-04-28,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Norte,PIX
+PED19184,2025-04-28,Acessórios,Headset HyperX Cloud,1,"426,55",5,"426,55",290,"136,55",Site Próprio,Nordeste,Boleto
+PED19195,2025-04-28,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Site Próprio,Sudeste,Boleto
+PED19213,2025-04-28,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Cartão de Crédito
+PED19243,2025-04-29,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,PIX
+PED19249,2025-04-29,Smartphones,Motorola Edge 50,3,2499,0,7497,5700,1797,Loja Física - SP,Sudeste,PIX
+PED19251,2025-04-29,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED19268,2025-04-29,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,PIX
+PED19288,2025-04-30,Tablets,iPad Air,1,"4929,15",15,"4929,15",4700,"229,15",Site Próprio,Sudeste,Cartão de Crédito
+PED19292,2025-04-30,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,PIX
+PED19299,2025-04-30,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED19310,2025-04-30,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED19351,2025-05-01,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Nordeste,PIX
+PED19424,2025-05-02,Acessórios,Fone Sony WH-1000XM5,1,"2249,1",10,"2249,1",1800,"449,1",Site Próprio,Sudeste,Cartão de Crédito
+PED19434,2025-05-02,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Nordeste,PIX
+PED19454,2025-05-02,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED19486,2025-05-03,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Norte,Cartão de Crédito
+PED19528,2025-05-03,Acessórios,Webcam Logitech C920,1,"424,15",15,"424,15",320,"104,15",Marketplace (Mercado Livre),Centro-Oeste,PIX
+PED19562,2025-05-04,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED19578,2025-05-04,Notebooks,Notebook Lenovo IdeaPad 3,1,"2464,15",15,"2464,15",2300,"164,15",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED19622,2025-05-05,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Norte,Cartão de Crédito
+PED19654,2025-05-05,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED19667,2025-05-06,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sul,PIX
+PED19732,2025-05-07,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED19756,2025-05-07,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Sudeste,Cartão de Débito
+PED19799,2025-05-08,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - SP,Sudeste,PIX
+PED19827,2025-05-08,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED19832,2025-05-08,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Nordeste,PIX
+PED19839,2025-05-08,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Sudeste,Cartão de Crédito
+PED19850,2025-05-09,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Nordeste,Cartão de Crédito
+PED19858,2025-05-09,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED19873,2025-05-09,Monitores,"Monitor Samsung Curvo 32""",1,"2609,1",10,"2609,1",2200,"409,1",Site Próprio,Sudeste,Cartão de Crédito
+PED19876,2025-05-09,Acessórios,Mouse Logitech MX Master,1,"479,2",20,"479,2",380,"99,2",Site Próprio,Centro-Oeste,PIX
+PED19877,2025-05-09,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sul,PIX
+PED19905,2025-05-09,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED19947,2025-05-10,Notebooks,Notebook Lenovo IdeaPad 3,1,"2319,2",20,"2319,2",2300,"19,2",Loja Física - RJ,Sudeste,Cartão de Crédito
+PED19961,2025-05-10,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED19976,2025-05-10,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED19977,2025-05-10,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,PIX
+PED19998,2025-05-11,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20000,2025-05-11,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,Cartão de Débito
+PED20014,2025-05-11,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sul,PIX
+PED20039,2025-05-12,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED20057,2025-05-12,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Cartão de Crédito
+PED20095,2025-05-13,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20099,2025-05-13,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED20100,2025-05-13,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED20128,2025-05-13,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED20131,2025-05-13,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED20133,2025-05-13,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Nordeste,PIX
+PED20134,2025-05-13,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Cartão de Crédito
+PED20150,2025-05-14,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED20154,2025-05-14,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20163,2025-05-14,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED20181,2025-05-14,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Loja Física - SP,Sudeste,PIX
+PED20186,2025-05-14,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED20193,2025-05-14,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED20199,2025-05-14,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sul,PIX
+PED20203,2025-05-14,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Centro-Oeste,Boleto
+PED20230,2025-05-15,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sul,Cartão de Crédito
+PED20251,2025-05-15,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED20257,2025-05-15,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED20273,2025-05-16,Monitores,"Monitor Samsung Curvo 32""",1,"2609,1",10,"2609,1",2200,"409,1",Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED20277,2025-05-16,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sul,PIX
+PED20300,2025-05-16,Notebooks,Notebook Lenovo IdeaPad 3,1,"2464,15",15,"2464,15",2300,"164,15",Loja Física - SP,Sudeste,PIX
+PED20329,2025-05-16,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Norte,PIX
+PED20330,2025-05-16,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Norte,Cartão de Crédito
+PED20360,2025-05-17,Notebooks,Notebook Dell Inspiron 15,1,"2974,15",15,"2974,15",2800,"174,15",Site Próprio,Sudeste,Cartão de Crédito
+PED20388,2025-05-17,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Centro-Oeste,PIX
+PED20393,2025-05-17,Tablets,Xiaomi Pad 6,1,"1839,2",20,"1839,2",1750,"89,2",Site Próprio,Sudeste,PIX
+PED20428,2025-05-18,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Site Próprio,Nordeste,Boleto
+PED20430,2025-05-18,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Nordeste,Cartão de Crédito
+PED20460,2025-05-18,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED20492,2025-05-19,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED20534,2025-05-20,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Sudeste,PIX
+PED20550,2025-05-20,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,PIX
+PED20570,2025-05-20,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sul,Boleto
+PED20587,2025-05-20,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - SP,Sudeste,Cartão de Crédito
+PED20598,2025-05-21,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Crédito
+PED20671,2025-05-22,Tablets,iPad Air,1,"4639,2",20,"4639,2",4700,"-60,8",Loja Física - RJ,Sudeste,Cartão de Crédito
+PED20672,2025-05-22,Tablets,Samsung Galaxy Tab S9,1,"4274,05",5,"4274,05",3500,"774,05",Site Próprio,Nordeste,Cartão de Crédito
+PED20697,2025-05-22,Notebooks,Notebook Dell Inspiron 15,1,"2799,2",20,"2799,2",2800,"-0,8",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED20766,2025-05-23,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20784,2025-05-23,Tablets,Xiaomi Pad 6,1,"2184,05",5,"2184,05",1750,"434,05",Marketplace (Amazon),Sudeste,Cartão de Débito
+PED20791,2025-05-23,Acessórios,Webcam Logitech C920,1,"424,15",15,"424,15",320,"104,15",Marketplace (Mercado Livre),Sudeste,PIX
+PED20815,2025-05-24,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sul,PIX
+PED20866,2025-05-25,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20869,2025-05-25,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sul,Boleto
+PED20883,2025-05-25,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,PIX
+PED20888,2025-05-25,Monitores,"Monitor Samsung Curvo 32""",1,"2319,2",20,"2319,2",2200,"119,2",Loja Física - SP,Norte,PIX
+PED20900,2025-05-25,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Norte,Cartão de Crédito
+PED20907,2025-05-26,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sul,Boleto
+PED20918,2025-05-26,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Mercado Livre),Sudeste,PIX
+PED20925,2025-05-26,Smartphones,Samsung Galaxy S24,1,"3654,15",15,"3654,15",3400,"254,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20926,2025-05-26,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sul,PIX
+PED20927,2025-05-26,Monitores,"Monitor LG 27"" 4K",1,"1759,2",20,"1759,2",1650,"109,2",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED20952,2025-05-26,Notebooks,Notebook Lenovo IdeaPad 3,3,2899,0,8697,6900,1797,Loja Física - SP,Sudeste,Cartão de Crédito
+PED20983,2025-05-27,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Cartão de Débito
+PED20987,2025-05-27,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED20990,2025-05-27,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Sudeste,PIX
+PED20993,2025-05-27,Smartphones,iPhone 15,1,"5224,05",5,"5224,05",4500,"724,05",Loja Física - RJ,Centro-Oeste,PIX
+PED21005,2025-05-27,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Nordeste,PIX
+PED21021,2025-05-27,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED21052,2025-05-28,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED21073,2025-05-28,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sul,PIX
+PED21106,2025-05-29,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED21133,2025-05-29,Notebooks,Notebook Dell Inspiron 15,1,"2974,15",15,"2974,15",2800,"174,15",Site Próprio,Sudeste,Boleto
+PED21216,2025-05-30,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Cartão de Crédito
+PED21234,2025-05-31,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Sudeste,PIX
+PED21249,2025-05-31,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED21254,2025-05-31,Notebooks,Notebook Dell Inspiron 15,3,3499,0,10497,8400,2097,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED21257,2025-05-31,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED21263,2025-05-31,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Amazon),Sul,PIX
+PED21270,2025-05-31,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Nordeste,PIX
+PED21275,2025-05-31,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - SP,Centro-Oeste,PIX
+PED21289,2025-06-01,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED21321,2025-06-01,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - RJ,Nordeste,PIX
+PED21327,2025-06-02,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Loja Física - RJ,Sudeste,PIX
+PED21334,2025-06-02,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Sul,Cartão de Crédito
+PED21340,2025-06-02,Tablets,Samsung Galaxy Tab S9,3,4499,0,13497,10500,2997,Site Próprio,Nordeste,Cartão de Débito
+PED21377,2025-06-02,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED21417,2025-06-03,Monitores,"Monitor Dell UltraSharp 24""",2,"1619,1",10,"3238,2",2700,"538,2",Site Próprio,Sul,Cartão de Crédito
+PED21424,2025-06-03,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - SP,Nordeste,Cartão de Crédito
+PED21457,2025-06-04,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED21460,2025-06-04,Monitores,"Monitor Samsung Curvo 32""",1,"2754,05",5,"2754,05",2200,"554,05",Marketplace (Amazon),Sudeste,PIX
+PED21477,2025-06-04,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Nordeste,Cartão de Crédito
+PED21488,2025-06-04,Tablets,Xiaomi Pad 6,1,"2184,05",5,"2184,05",1750,"434,05",Loja Física - RJ,Norte,Cartão de Crédito
+PED21492,2025-06-04,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED21500,2025-06-05,Tablets,iPad Air,1,"4929,15",15,"4929,15",4700,"229,15",Loja Física - SP,Sudeste,PIX
+PED21506,2025-06-05,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED21514,2025-06-05,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,PIX
+PED21519,2025-06-05,Notebooks,Notebook Dell Inspiron 15,1,"3324,05",5,"3324,05",2800,"524,05",Loja Física - SP,Sudeste,Cartão de Crédito
+PED21525,2025-06-05,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED21575,2025-06-06,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - SP,Nordeste,PIX
+PED21592,2025-06-06,Tablets,iPad Air,2,5799,0,11598,9400,2198,Site Próprio,Sudeste,Cartão de Crédito
+PED21599,2025-06-06,Notebooks,Notebook Acer Aspire 5,2,"2879,1",10,"5758,2",5000,"758,2",Marketplace (Mercado Livre),Sudeste,Boleto
+PED21604,2025-06-06,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Sudeste,Boleto
+PED21622,2025-06-06,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - SP,Sudeste,Cartão de Débito
+PED21625,2025-06-06,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,PIX
+PED21645,2025-06-07,Tablets,iPad Air,1,"5509,05",5,"5509,05",4700,"809,05",Loja Física - RJ,Sul,Boleto
+PED21662,2025-06-07,Acessórios,Teclado Mecânico HyperX,1,"639,2",20,"639,2",520,"119,2",Loja Física - RJ,Sudeste,Cartão de Crédito
+PED21687,2025-06-07,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,Cartão de Crédito
+PED21716,2025-06-08,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED21718,2025-06-08,Acessórios,Headset HyperX Cloud,1,"426,55",5,"426,55",290,"136,55",Marketplace (Mercado Livre),Sudeste,PIX
+PED21732,2025-06-08,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Norte,PIX
+PED21733,2025-06-08,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED21783,2025-06-09,Monitores,"Monitor LG 27"" 4K",2,"1979,1",10,"3958,2",3300,"658,2",Site Próprio,Sudeste,Cartão de Crédito
+PED21846,2025-06-10,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Nordeste,Cartão de Crédito
+PED21853,2025-06-10,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Nordeste,Boleto
+PED21867,2025-06-10,Notebooks,Notebook Acer Aspire 5,1,"2559,2",20,"2559,2",2500,"59,2",Site Próprio,Sudeste,Cartão de Crédito
+PED21880,2025-06-11,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Nordeste,Boleto
+PED21898,2025-06-11,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Sudeste,PIX
+PED21903,2025-06-11,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED21933,2025-06-12,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Site Próprio,Sul,Cartão de Crédito
+PED21943,2025-06-12,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Site Próprio,Sudeste,PIX
+PED21948,2025-06-12,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Site Próprio,Sudeste,Boleto
+PED21956,2025-06-12,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED22011,2025-06-13,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED22024,2025-06-13,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED22025,2025-06-13,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Boleto
+PED22033,2025-06-13,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED22083,2025-06-14,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sul,PIX
+PED22086,2025-06-14,Monitores,"Monitor Dell UltraSharp 24""",1,"1619,1",10,"1619,1",1350,"269,1",Site Próprio,Sudeste,Cartão de Crédito
+PED22089,2025-06-14,Smartphones,iPhone 15,2,"5224,05",5,"10448,1",9000,"1448,1",Loja Física - SP,Sudeste,PIX
+PED22108,2025-06-14,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED22112,2025-06-14,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Cartão de Crédito
+PED22130,2025-06-15,Monitores,"Monitor Samsung Curvo 32""",1,"2754,05",5,"2754,05",2200,"554,05",Marketplace (Mercado Livre),Sudeste,PIX
+PED22136,2025-06-15,Smartphones,iPhone 15,1,"5224,05",5,"5224,05",4500,"724,05",Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED22170,2025-06-15,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sudeste,PIX
+PED22171,2025-06-15,Monitores,"Monitor Dell UltraSharp 24""",1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Mercado Livre),Sudeste,PIX
+PED22194,2025-06-16,Acessórios,Fone Sony WH-1000XM5,1,"1999,2",20,"1999,2",1800,"199,2",Loja Física - RJ,Sudeste,Cartão de Crédito
+PED22210,2025-06-16,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Loja Física - RJ,Sudeste,Cartão de Débito
+PED22234,2025-06-17,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sul,Cartão de Débito
+PED22249,2025-06-17,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sul,Cartão de Débito
+PED22274,2025-06-17,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sudeste,Boleto
+PED22278,2025-06-17,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sul,Cartão de Crédito
+PED22284,2025-06-17,Notebooks,Notebook Acer Aspire 5,2,"2559,2",20,"5118,4",5000,"118,4",Site Próprio,Nordeste,Cartão de Crédito
+PED22332,2025-06-18,Monitores,"Monitor LG 27"" 4K",1,"1759,2",20,"1759,2",1650,"109,2",Site Próprio,Sudeste,Cartão de Débito
+PED22340,2025-06-18,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED22347,2025-06-19,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Site Próprio,Sudeste,Cartão de Crédito
+PED22348,2025-06-19,Tablets,Samsung Galaxy Tab S9,1,"3599,2",20,"3599,2",3500,"99,2",Site Próprio,Nordeste,PIX
+PED22354,2025-06-19,Monitores,"Monitor Samsung Curvo 32""",2,2899,0,5798,4400,1398,Site Próprio,Sudeste,Cartão de Crédito
+PED22362,2025-06-19,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sudeste,Cartão de Crédito
+PED22403,2025-06-19,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,PIX
+PED22415,2025-06-20,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Sudeste,Cartão de Crédito
+PED22462,2025-06-20,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED22481,2025-06-20,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED22492,2025-06-21,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Marketplace (Mercado Livre),Sul,PIX
+PED22519,2025-06-21,Tablets,Samsung Galaxy Tab S9,3,"3599,2",20,"10797,6",10500,"297,6",Site Próprio,Sul,Cartão de Crédito
+PED22528,2025-06-21,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - RJ,Sul,Cartão de Crédito
+PED22537,2025-06-21,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Norte,PIX
+PED22551,2025-06-22,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Centro-Oeste,PIX
+PED22579,2025-06-22,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED22597,2025-06-23,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED22610,2025-06-23,Notebooks,Notebook Lenovo IdeaPad 3,1,"2319,2",20,"2319,2",2300,"19,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED22611,2025-06-23,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - SP,Norte,Cartão de Crédito
+PED22624,2025-06-23,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED22638,2025-06-23,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Nordeste,Cartão de Débito
+PED22655,2025-06-24,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Boleto
+PED22656,2025-06-24,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sudeste,Boleto
+PED22668,2025-06-24,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sul,Cartão de Crédito
+PED22676,2025-06-24,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED22757,2025-06-25,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Nordeste,PIX
+PED22760,2025-06-26,Smartphones,Xiaomi Redmi Note 13,1,"1529,15",15,"1529,15",1350,"179,15",Loja Física - SP,Sudeste,Cartão de Crédito
+PED22770,2025-06-26,Monitores,"Monitor Dell UltraSharp 24""",1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Amazon),Sudeste,PIX
+PED22805,2025-06-26,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Boleto
+PED22826,2025-06-27,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sudeste,PIX
+PED22830,2025-06-27,Monitores,"Monitor Samsung Curvo 32""",2,2899,0,5798,4400,1398,Loja Física - RJ,Sudeste,PIX
+PED22831,2025-06-27,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Boleto
+PED22832,2025-06-27,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED22861,2025-06-27,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED22884,2025-06-27,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED22896,2025-06-28,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Norte,Cartão de Crédito
+PED22899,2025-06-28,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sul,Cartão de Crédito
+PED22903,2025-06-28,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED22948,2025-06-28,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED22957,2025-06-29,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - SP,Nordeste,Cartão de Crédito
+PED22968,2025-06-29,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Marketplace (Mercado Livre),Nordeste,PIX
+PED23001,2025-06-30,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED23009,2025-06-30,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Sudeste,Boleto
+PED23038,2025-06-30,Acessórios,Teclado Mecânico HyperX,1,"679,15",15,"679,15",520,"159,15",Marketplace (Amazon),Centro-Oeste,Cartão de Débito
+PED23060,2025-07-01,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,PIX
+PED23065,2025-07-01,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Boleto
+PED23067,2025-07-01,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED23083,2025-07-01,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Marketplace (Amazon),Nordeste,PIX
+PED23089,2025-07-01,Smartphones,Samsung Galaxy S24,2,"3869,1",10,"7738,2",6800,"938,2",Site Próprio,Sudeste,PIX
+PED23116,2025-07-02,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - RJ,Sul,Cartão de Crédito
+PED23154,2025-07-03,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED23163,2025-07-03,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED23178,2025-07-03,Smartphones,Xiaomi Redmi Note 13,3,1799,0,5397,4050,1347,Marketplace (Amazon),Norte,Cartão de Débito
+PED23186,2025-07-03,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Norte,PIX
+PED23200,2025-07-03,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Marketplace (Mercado Livre),Norte,PIX
+PED23203,2025-07-03,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED23206,2025-07-03,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Site Próprio,Sudeste,Cartão de Crédito
+PED23215,2025-07-04,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED23264,2025-07-04,Tablets,Samsung Galaxy Tab S9,1,"3599,2",20,"3599,2",3500,"99,2",Loja Física - RJ,Sudeste,PIX
+PED23292,2025-07-05,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Cartão de Crédito
+PED23299,2025-07-05,Notebooks,Notebook Lenovo IdeaPad 3,2,"2754,05",5,"5508,1",4600,"908,1",Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED23301,2025-07-05,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Boleto
+PED23303,2025-07-05,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Norte,PIX
+PED23322,2025-07-05,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED23327,2025-07-05,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Site Próprio,Sudeste,Cartão de Crédito
+PED23329,2025-07-06,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Sudeste,Cartão de Crédito
+PED23340,2025-07-06,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED23364,2025-07-06,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,PIX
+PED23373,2025-07-06,Monitores,"Monitor Dell UltraSharp 24""",3,1799,0,5397,4050,1347,Site Próprio,Sudeste,Cartão de Crédito
+PED23469,2025-07-08,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Nordeste,Cartão de Débito
+PED23472,2025-07-08,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED23499,2025-07-09,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sul,PIX
+PED23545,2025-07-09,Acessórios,Headset HyperX Cloud,1,"404,1",10,"404,1",290,"114,1",Marketplace (Mercado Livre),Sudeste,PIX
+PED23573,2025-07-10,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Marketplace (Amazon),Sudeste,PIX
+PED23578,2025-07-10,Smartphones,Xiaomi Redmi Note 13,1,"1709,05",5,"1709,05",1350,"359,05",Loja Física - SP,Nordeste,PIX
+PED23587,2025-07-10,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Boleto
+PED23608,2025-07-11,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Norte,Boleto
+PED23614,2025-07-11,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,PIX
+PED23643,2025-07-11,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Loja Física - SP,Norte,PIX
+PED23678,2025-07-12,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED23685,2025-07-12,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED23688,2025-07-12,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Sudeste,PIX
+PED23703,2025-07-12,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - SP,Nordeste,Cartão de Crédito
+PED23721,2025-07-12,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,Boleto
+PED23727,2025-07-12,Notebooks,Notebook Lenovo IdeaPad 3,1,"2464,15",15,"2464,15",2300,"164,15",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED23731,2025-07-12,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED23743,2025-07-13,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED23745,2025-07-13,Monitores,"Monitor Samsung Curvo 32""",2,2899,0,5798,4400,1398,Loja Física - SP,Nordeste,Cartão de Crédito
+PED23762,2025-07-13,Acessórios,Fone Sony WH-1000XM5,1,"1999,2",20,"1999,2",1800,"199,2",Site Próprio,Sudeste,Boleto
+PED23777,2025-07-14,Smartphones,Motorola Edge 50,1,"2374,05",5,"2374,05",1900,"474,05",Loja Física - SP,Centro-Oeste,Boleto
+PED23785,2025-07-14,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Boleto
+PED23817,2025-07-14,Notebooks,Notebook Acer Aspire 5,2,"3039,05",5,"6078,1",5000,"1078,1",Loja Física - RJ,Sudeste,Cartão de Crédito
+PED23837,2025-07-15,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED23838,2025-07-15,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED23846,2025-07-15,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Sudeste,Boleto
+PED23853,2025-07-15,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - RJ,Norte,PIX
+PED23856,2025-07-15,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED23863,2025-07-15,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED23869,2025-07-15,Smartphones,iPhone 15,1,"4949,1",10,"4949,1",4500,"449,1",Site Próprio,Sul,Cartão de Crédito
+PED23884,2025-07-15,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED23910,2025-07-16,Monitores,"Monitor Dell UltraSharp 24""",1,"1439,2",20,"1439,2",1350,"89,2",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED23916,2025-07-16,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - RJ,Sudeste,PIX
+PED23936,2025-07-16,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sul,Cartão de Crédito
+PED23941,2025-07-16,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED23944,2025-07-16,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sudeste,PIX
+PED23951,2025-07-17,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Amazon),Sudeste,Boleto
+PED23958,2025-07-17,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Norte,Cartão de Crédito
+PED23963,2025-07-17,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Nordeste,Boleto
+PED23964,2025-07-17,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Cartão de Crédito
+PED23968,2025-07-17,Smartphones,Samsung Galaxy S24,1,"3654,15",15,"3654,15",3400,"254,15",Site Próprio,Sudeste,PIX
+PED23973,2025-07-17,Acessórios,Teclado Mecânico HyperX,1,"679,15",15,"679,15",520,"159,15",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED23982,2025-07-17,Acessórios,Teclado Mecânico HyperX,2,799,0,1598,1040,558,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED23988,2025-07-17,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Nordeste,Cartão de Débito
+PED24005,2025-07-18,Notebooks,Notebook Lenovo IdeaPad 3,1,"2609,1",10,"2609,1",2300,"309,1",Site Próprio,Sudeste,PIX
+PED24015,2025-07-18,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED24045,2025-07-18,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Débito
+PED24046,2025-07-18,Monitores,"Monitor LG 27"" 4K",1,"1759,2",20,"1759,2",1650,"109,2",Loja Física - SP,Norte,PIX
+PED24054,2025-07-18,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Sul,Cartão de Crédito
+PED24059,2025-07-18,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Site Próprio,Sul,PIX
+PED24066,2025-07-19,Acessórios,Headset HyperX Cloud,1,"359,2",20,"359,2",290,"69,2",Loja Física - SP,Sudeste,Boleto
+PED24085,2025-07-19,Notebooks,Notebook Acer Aspire 5,1,"2719,15",15,"2719,15",2500,"219,15",Site Próprio,Sul,Cartão de Crédito
+PED24101,2025-07-19,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED24118,2025-07-19,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED24122,2025-07-19,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Nordeste,Cartão de Crédito
+PED24137,2025-07-20,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Marketplace (Amazon),Norte,Cartão de Crédito
+PED24181,2025-07-21,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,PIX
+PED24190,2025-07-21,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED24217,2025-07-21,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Boleto
+PED24218,2025-07-21,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,PIX
+PED24225,2025-07-21,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Centro-Oeste,PIX
+PED24241,2025-07-22,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Marketplace (Amazon),Nordeste,Boleto
+PED24262,2025-07-22,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED24266,2025-07-22,Smartphones,iPhone 15,1,"4949,1",10,"4949,1",4500,"449,1",Marketplace (Amazon),Sudeste,PIX
+PED24286,2025-07-23,Tablets,Samsung Galaxy Tab S9,1,"3824,15",15,"3824,15",3500,"324,15",Marketplace (Mercado Livre),Sul,PIX
+PED24300,2025-07-23,Notebooks,Notebook Lenovo IdeaPad 3,1,"2319,2",20,"2319,2",2300,"19,2",Marketplace (Mercado Livre),Nordeste,PIX
+PED24339,2025-07-24,Tablets,Xiaomi Pad 6,2,"2184,05",5,"4368,1",3500,"868,1",Marketplace (Amazon),Sul,Cartão de Crédito
+PED24352,2025-07-24,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Loja Física - SP,Centro-Oeste,Boleto
+PED24354,2025-07-24,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,PIX
+PED24359,2025-07-24,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED24360,2025-07-24,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED24362,2025-07-24,Acessórios,Webcam Logitech C920,1,"449,1",10,"449,1",320,"129,1",Site Próprio,Sudeste,Cartão de Crédito
+PED24365,2025-07-24,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED24403,2025-07-25,Notebooks,Notebook Lenovo IdeaPad 3,1,"2754,05",5,"2754,05",2300,"454,05",Site Próprio,Sul,Cartão de Crédito
+PED24412,2025-07-25,Tablets,Samsung Galaxy Tab S9,1,"4049,1",10,"4049,1",3500,"549,1",Site Próprio,Centro-Oeste,Boleto
+PED24422,2025-07-25,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,PIX
+PED24447,2025-07-25,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED24455,2025-07-25,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Cartão de Crédito
+PED24471,2025-07-26,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Norte,Cartão de Crédito
+PED24514,2025-07-26,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Norte,PIX
+PED24525,2025-07-26,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Boleto
+PED24526,2025-07-26,Tablets,iPad Air,1,"5509,05",5,"5509,05",4700,"809,05",Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED24628,2025-07-28,Smartphones,Motorola Edge 50,2,"2249,1",10,"4498,2",3800,"698,2",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED24648,2025-07-29,Acessórios,Teclado Mecânico HyperX,1,"639,2",20,"639,2",520,"119,2",Marketplace (Mercado Livre),Sul,Boleto
+PED24662,2025-07-29,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Nordeste,PIX
+PED24703,2025-07-30,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED24705,2025-07-30,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Nordeste,PIX
+PED24719,2025-07-30,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,PIX
+PED24732,2025-07-30,Acessórios,Mouse Logitech MX Master,1,"479,2",20,"479,2",380,"99,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED24734,2025-07-30,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Sul,Cartão de Crédito
+PED24735,2025-07-30,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Débito
+PED24743,2025-07-31,Smartphones,iPhone 15,1,"4949,1",10,"4949,1",4500,"449,1",Marketplace (Mercado Livre),Centro-Oeste,Boleto
+PED24772,2025-07-31,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED24796,2025-07-31,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED24803,2025-08-01,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - SP,Sul,PIX
+PED24805,2025-08-01,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,PIX
+PED24810,2025-08-01,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED24814,2025-08-01,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Nordeste,Cartão de Crédito
+PED24887,2025-08-02,Smartphones,Samsung Galaxy S24,2,"3439,2",20,"6878,4",6800,"78,4",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED24889,2025-08-02,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED24931,2025-08-02,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED24939,2025-08-02,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Norte,Boleto
+PED24946,2025-08-02,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED24973,2025-08-03,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sul,Cartão de Crédito
+PED24976,2025-08-03,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,PIX
+PED24992,2025-08-03,Tablets,Samsung Galaxy Tab S9,2,"3599,2",20,"7198,4",7000,"198,4",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED24995,2025-08-03,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED25003,2025-08-04,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - RJ,Sul,Cartão de Crédito
+PED25023,2025-08-04,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sul,Cartão de Crédito
+PED25055,2025-08-04,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED25064,2025-08-05,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Nordeste,Cartão de Crédito
+PED25077,2025-08-05,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,PIX
+PED25081,2025-08-05,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sul,PIX
+PED25092,2025-08-05,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Cartão de Crédito
+PED25100,2025-08-05,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED25140,2025-08-06,Notebooks,Notebook Acer Aspire 5,1,"3039,05",5,"3039,05",2500,"539,05",Site Próprio,Sul,Cartão de Crédito
+PED25163,2025-08-07,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - SP,Norte,Cartão de Crédito
+PED25189,2025-08-07,Notebooks,Notebook Lenovo IdeaPad 3,1,"2609,1",10,"2609,1",2300,"309,1",Site Próprio,Norte,PIX
+PED25239,2025-08-08,Smartphones,Xiaomi Redmi Note 13,1,"1529,15",15,"1529,15",1350,"179,15",Loja Física - RJ,Sudeste,Boleto
+PED25242,2025-08-08,Smartphones,iPhone 15,1,"5224,05",5,"5224,05",4500,"724,05",Site Próprio,Sul,Cartão de Crédito
+PED25275,2025-08-08,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED25281,2025-08-08,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Nordeste,Cartão de Crédito
+PED25284,2025-08-08,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25293,2025-08-09,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Cartão de Crédito
+PED25294,2025-08-09,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED25312,2025-08-09,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Nordeste,Cartão de Crédito
+PED25332,2025-08-09,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Débito
+PED25337,2025-08-09,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Marketplace (Amazon),Sudeste,PIX
+PED25349,2025-08-09,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Nordeste,PIX
+PED25364,2025-08-10,Monitores,"Monitor Samsung Curvo 32""",2,"2464,15",15,"4928,3",4400,"528,3",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25383,2025-08-10,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Marketplace (Mercado Livre),Sudeste,Boleto
+PED25389,2025-08-10,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Cartão de Crédito
+PED25396,2025-08-10,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED25397,2025-08-10,Acessórios,Mouse Logitech MX Master,1,"509,15",15,"509,15",380,"129,15",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED25400,2025-08-10,Tablets,iPad Air,1,"5219,1",10,"5219,1",4700,"519,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25467,2025-08-12,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Centro-Oeste,Boleto
+PED25489,2025-08-12,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Sul,Cartão de Débito
+PED25491,2025-08-12,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED25492,2025-08-12,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED25499,2025-08-12,Tablets,Xiaomi Pad 6,1,"2184,05",5,"2184,05",1750,"434,05",Site Próprio,Nordeste,Cartão de Crédito
+PED25506,2025-08-12,Smartphones,iPhone 15,1,"4674,15",15,"4674,15",4500,"174,15",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED25517,2025-08-12,Acessórios,Webcam Logitech C920,1,"399,2",20,"399,2",320,"79,2",Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED25527,2025-08-12,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,PIX
+PED25529,2025-08-12,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED25534,2025-08-13,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Marketplace (Amazon),Nordeste,Cartão de Débito
+PED25555,2025-08-13,Notebooks,MacBook Air M2,2,"7199,2",20,"14398,4",14400,"-1,6",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED25556,2025-08-13,Tablets,iPad Air,2,5799,0,11598,9400,2198,Site Próprio,Sul,Boleto
+PED25557,2025-08-13,Smartphones,Samsung Galaxy S24,1,"4084,05",5,"4084,05",3400,"684,05",Site Próprio,Centro-Oeste,Boleto
+PED25569,2025-08-13,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED25579,2025-08-13,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Cartão de Débito
+PED25603,2025-08-14,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Loja Física - SP,Sudeste,Cartão de Crédito
+PED25605,2025-08-14,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED25615,2025-08-14,Monitores,"Monitor Dell UltraSharp 24""",1,"1709,05",5,"1709,05",1350,"359,05",Marketplace (Amazon),Nordeste,PIX
+PED25616,2025-08-14,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED25635,2025-08-14,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sudeste,Boleto
+PED25643,2025-08-14,Notebooks,Notebook Acer Aspire 5,1,"2559,2",20,"2559,2",2500,"59,2",Marketplace (Amazon),Sudeste,PIX
+PED25646,2025-08-14,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,Cartão de Crédito
+PED25653,2025-08-15,Monitores,"Monitor Dell UltraSharp 24""",1,"1709,05",5,"1709,05",1350,"359,05",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED25663,2025-08-15,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sul,Boleto
+PED25673,2025-08-15,Tablets,Xiaomi Pad 6,1,"1954,15",15,"1954,15",1750,"204,15",Site Próprio,Sudeste,Cartão de Crédito
+PED25678,2025-08-15,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25706,2025-08-15,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sudeste,PIX
+PED25710,2025-08-15,Acessórios,Mouse Logitech MX Master,1,"509,15",15,"509,15",380,"129,15",Loja Física - SP,Nordeste,Cartão de Crédito
+PED25719,2025-08-16,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - RJ,Norte,Boleto
+PED25721,2025-08-16,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25728,2025-08-16,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Boleto
+PED25732,2025-08-16,Notebooks,Notebook Acer Aspire 5,3,"3039,05",5,"9117,15",7500,"1617,15",Loja Física - SP,Sudeste,PIX
+PED25756,2025-08-16,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Nordeste,Cartão de Crédito
+PED25757,2025-08-16,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Amazon),Sul,Cartão de Crédito
+PED25767,2025-08-16,Monitores,"Monitor Dell UltraSharp 24""",1,"1709,05",5,"1709,05",1350,"359,05",Marketplace (Mercado Livre),Sudeste,Boleto
+PED25777,2025-08-16,Tablets,Xiaomi Pad 6,1,"2184,05",5,"2184,05",1750,"434,05",Site Próprio,Nordeste,Cartão de Crédito
+PED25779,2025-08-16,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sul,Cartão de Crédito
+PED25809,2025-08-17,Monitores,"Monitor Dell UltraSharp 24""",1,"1709,05",5,"1709,05",1350,"359,05",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25818,2025-08-17,Smartphones,Motorola Edge 50,1,"2249,1",10,"2249,1",1900,"349,1",Marketplace (Amazon),Sul,PIX
+PED25821,2025-08-17,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED25840,2025-08-18,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Crédito
+PED25841,2025-08-18,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Sudeste,PIX
+PED25866,2025-08-18,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED25869,2025-08-18,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED25875,2025-08-18,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25903,2025-08-19,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED25908,2025-08-19,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Sul,Cartão de Crédito
+PED25913,2025-08-19,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED25923,2025-08-19,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25934,2025-08-19,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Boleto
+PED25941,2025-08-19,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Loja Física - RJ,Nordeste,PIX
+PED25949,2025-08-20,Monitores,"Monitor LG 27"" 4K",3,2199,0,6597,4950,1647,Site Próprio,Sudeste,Cartão de Crédito
+PED25962,2025-08-20,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25964,2025-08-20,Acessórios,Headset HyperX Cloud,1,"404,1",10,"404,1",290,"114,1",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED25976,2025-08-20,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED25985,2025-08-20,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Centro-Oeste,PIX
+PED25988,2025-08-20,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED26037,2025-08-21,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED26046,2025-08-21,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED26067,2025-08-22,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Sul,PIX
+PED26072,2025-08-22,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26098,2025-08-22,Tablets,iPad Air,1,"5509,05",5,"5509,05",4700,"809,05",Site Próprio,Norte,Cartão de Crédito
+PED26112,2025-08-22,Monitores,"Monitor LG 27"" 4K",1,"1979,1",10,"1979,1",1650,"329,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26116,2025-08-22,Smartphones,iPhone 15,1,"4674,15",15,"4674,15",4500,"174,15",Marketplace (Amazon),Nordeste,Cartão de Débito
+PED26131,2025-08-22,Acessórios,Teclado Mecânico HyperX,1,"759,05",5,"759,05",520,"239,05",Site Próprio,Centro-Oeste,PIX
+PED26133,2025-08-22,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sul,Cartão de Crédito
+PED26149,2025-08-23,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Sul,Cartão de Débito
+PED26178,2025-08-23,Notebooks,Notebook Dell Inspiron 15,1,"2974,15",15,"2974,15",2800,"174,15",Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED26179,2025-08-23,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sudeste,PIX
+PED26189,2025-08-23,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Site Próprio,Sudeste,Cartão de Crédito
+PED26197,2025-08-23,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sul,Boleto
+PED26215,2025-08-24,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED26243,2025-08-24,Acessórios,Teclado Mecânico HyperX,2,799,0,1598,1040,558,Site Próprio,Centro-Oeste,Cartão de Débito
+PED26262,2025-08-24,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Loja Física - RJ,Norte,PIX
+PED26306,2025-08-25,Monitores,"Monitor Dell UltraSharp 24""",1,"1709,05",5,"1709,05",1350,"359,05",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26314,2025-08-25,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED26338,2025-08-26,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED26374,2025-08-26,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Norte,Boleto
+PED26399,2025-08-27,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sul,PIX
+PED26404,2025-08-27,Tablets,iPad Air,1,"4929,15",15,"4929,15",4700,"229,15",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED26412,2025-08-27,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED26442,2025-08-27,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26444,2025-08-27,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - SP,Norte,Boleto
+PED26458,2025-08-28,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Sul,Cartão de Crédito
+PED26464,2025-08-28,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,PIX
+PED26502,2025-08-28,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Sudeste,Boleto
+PED26517,2025-08-29,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - RJ,Sul,PIX
+PED26521,2025-08-29,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Norte,PIX
+PED26542,2025-08-29,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,PIX
+PED26552,2025-08-29,Tablets,Xiaomi Pad 6,1,"2184,05",5,"2184,05",1750,"434,05",Marketplace (Amazon),Sudeste,Boleto
+PED26562,2025-08-29,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED26566,2025-08-29,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED26582,2025-08-29,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Boleto
+PED26587,2025-08-30,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - SP,Nordeste,Cartão de Crédito
+PED26636,2025-08-30,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Site Próprio,Sudeste,Cartão de Crédito
+PED26675,2025-08-31,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - RJ,Sudeste,PIX
+PED26690,2025-08-31,Notebooks,Notebook Acer Aspire 5,2,"2559,2",20,"5118,4",5000,"118,4",Marketplace (Mercado Livre),Nordeste,PIX
+PED26723,2025-09-01,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Débito
+PED26742,2025-09-01,Monitores,"Monitor Dell UltraSharp 24""",1,"1619,1",10,"1619,1",1350,"269,1",Site Próprio,Sudeste,Cartão de Débito
+PED26773,2025-09-02,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Amazon),Sudeste,PIX
+PED26774,2025-09-02,Notebooks,Notebook Dell Inspiron 15,1,"3149,1",10,"3149,1",2800,"349,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26788,2025-09-02,Tablets,iPad Air,2,5799,0,11598,9400,2198,Marketplace (Amazon),Centro-Oeste,Cartão de Débito
+PED26796,2025-09-02,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED26812,2025-09-02,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Site Próprio,Sudeste,Cartão de Crédito
+PED26888,2025-09-04,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26894,2025-09-04,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Site Próprio,Sudeste,Cartão de Crédito
+PED26896,2025-09-04,Notebooks,Notebook Acer Aspire 5,1,"2719,15",15,"2719,15",2500,"219,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26920,2025-09-04,Smartphones,Samsung Galaxy S24,1,"4084,05",5,"4084,05",3400,"684,05",Loja Física - RJ,Norte,PIX
+PED26927,2025-09-04,Smartphones,Xiaomi Redmi Note 13,1,"1529,15",15,"1529,15",1350,"179,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26954,2025-09-05,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED26982,2025-09-05,Notebooks,Notebook Acer Aspire 5,3,3199,0,9597,7500,2097,Site Próprio,Sul,PIX
+PED26993,2025-09-05,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Boleto
+PED27002,2025-09-06,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED27057,2025-09-06,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Nordeste,Cartão de Débito
+PED27114,2025-09-08,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Sudeste,PIX
+PED27167,2025-09-09,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sul,Cartão de Crédito
+PED27182,2025-09-09,Smartphones,Xiaomi Redmi Note 13,3,1799,0,5397,4050,1347,Site Próprio,Sudeste,Cartão de Débito
+PED27211,2025-09-09,Monitores,"Monitor Dell UltraSharp 24""",1,"1439,2",20,"1439,2",1350,"89,2",Site Próprio,Sul,Cartão de Crédito
+PED27212,2025-09-09,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED27214,2025-09-09,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,PIX
+PED27220,2025-09-09,Acessórios,Headset HyperX Cloud,1,"381,65",15,"381,65",290,"91,65",Marketplace (Amazon),Sudeste,PIX
+PED27238,2025-09-10,Tablets,iPad Air,1,"5509,05",5,"5509,05",4700,"809,05",Loja Física - SP,Sudeste,Boleto
+PED27256,2025-09-10,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED27282,2025-09-11,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Site Próprio,Sudeste,PIX
+PED27288,2025-09-11,Smartphones,Xiaomi Redmi Note 13,2,1799,0,3598,2700,898,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED27308,2025-09-11,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Nordeste,Cartão de Crédito
+PED27317,2025-09-11,Smartphones,Motorola Edge 50,1,"2374,05",5,"2374,05",1900,"474,05",Site Próprio,Sudeste,PIX
+PED27345,2025-09-12,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Nordeste,Cartão de Crédito
+PED27352,2025-09-12,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED27405,2025-09-12,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - RJ,Sudeste,PIX
+PED27412,2025-09-12,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - RJ,Sul,Cartão de Crédito
+PED27467,2025-09-13,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Cartão de Crédito
+PED27470,2025-09-13,Notebooks,MacBook Air M2,2,8999,0,17998,14400,3598,Site Próprio,Nordeste,Cartão de Crédito
+PED27490,2025-09-14,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Site Próprio,Nordeste,PIX
+PED27498,2025-09-14,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,Cartão de Crédito
+PED27512,2025-09-14,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,PIX
+PED27513,2025-09-14,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Norte,PIX
+PED27517,2025-09-14,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sul,Cartão de Débito
+PED27519,2025-09-14,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED27538,2025-09-14,Tablets,iPad Air,1,"4929,15",15,"4929,15",4700,"229,15",Site Próprio,Nordeste,PIX
+PED27542,2025-09-15,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED27543,2025-09-15,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Centro-Oeste,PIX
+PED27550,2025-09-15,Acessórios,Webcam Logitech C920,3,"474,05",5,"1422,15",960,"462,15",Site Próprio,Sudeste,Boleto
+PED27554,2025-09-15,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED27556,2025-09-15,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED27558,2025-09-15,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED27647,2025-09-17,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Site Próprio,Sudeste,PIX
+PED27673,2025-09-17,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,PIX
+PED27680,2025-09-17,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED27688,2025-09-17,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Débito
+PED27692,2025-09-17,Notebooks,Notebook Lenovo IdeaPad 3,1,"2609,1",10,"2609,1",2300,"309,1",Loja Física - RJ,Sul,PIX
+PED27695,2025-09-17,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED27698,2025-09-17,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Nordeste,PIX
+PED27700,2025-09-17,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Norte,Cartão de Crédito
+PED27702,2025-09-18,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED27768,2025-09-19,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED27776,2025-09-19,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - RJ,Sul,Cartão de Crédito
+PED27786,2025-09-19,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - SP,Sul,Cartão de Crédito
+PED27787,2025-09-19,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - RJ,Nordeste,PIX
+PED27790,2025-09-19,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Sul,Cartão de Débito
+PED27796,2025-09-19,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,Cartão de Débito
+PED27814,2025-09-19,Notebooks,Notebook Lenovo IdeaPad 3,1,"2464,15",15,"2464,15",2300,"164,15",Site Próprio,Nordeste,Cartão de Crédito
+PED27838,2025-09-20,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED27842,2025-09-20,Monitores,"Monitor Samsung Curvo 32""",2,2899,0,5798,4400,1398,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED27878,2025-09-20,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - SP,Sul,Cartão de Crédito
+PED27883,2025-09-20,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - SP,Sul,Cartão de Crédito
+PED27888,2025-09-20,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Norte,PIX
+PED27900,2025-09-21,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED27905,2025-09-21,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Sul,Boleto
+PED27958,2025-09-22,Tablets,iPad Air,1,"5219,1",10,"5219,1",4700,"519,1",Site Próprio,Sudeste,Cartão de Débito
+PED27967,2025-09-22,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Loja Física - SP,Nordeste,Boleto
+PED28073,2025-09-24,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Crédito
+PED28086,2025-09-24,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Norte,Cartão de Débito
+PED28091,2025-09-24,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED28093,2025-09-24,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED28111,2025-09-25,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sul,Cartão de Crédito
+PED28112,2025-09-25,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED28124,2025-09-25,Acessórios,Webcam Logitech C920,1,"449,1",10,"449,1",320,"129,1",Site Próprio,Sudeste,PIX
+PED28125,2025-09-25,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - SP,Sudeste,Cartão de Crédito
+PED28152,2025-09-26,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Sudeste,PIX
+PED28154,2025-09-26,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Nordeste,Cartão de Crédito
+PED28177,2025-09-26,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED28180,2025-09-26,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED28207,2025-09-26,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED28210,2025-09-26,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,PIX
+PED28229,2025-09-27,Acessórios,Headset HyperX Cloud,1,"359,2",20,"359,2",290,"69,2",Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED28265,2025-09-27,Smartphones,Motorola Edge 50,1,"2249,1",10,"2249,1",1900,"349,1",Site Próprio,Sudeste,Boleto
+PED28270,2025-09-27,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sul,Cartão de Débito
+PED28271,2025-09-27,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Norte,PIX
+PED28333,2025-09-29,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Loja Física - SP,Sudeste,PIX
+PED28343,2025-09-29,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED28356,2025-09-29,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Sudeste,PIX
+PED28368,2025-09-29,Notebooks,Notebook Lenovo IdeaPad 3,1,"2754,05",5,"2754,05",2300,"454,05",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED28373,2025-09-29,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Amazon),Norte,PIX
+PED28397,2025-09-30,Monitores,"Monitor LG 27"" 4K",1,"1979,1",10,"1979,1",1650,"329,1",Site Próprio,Sudeste,Boleto
+PED28422,2025-09-30,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sul,PIX
+PED28424,2025-09-30,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sul,PIX
+PED28440,2025-10-01,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED28442,2025-10-01,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Nordeste,PIX
+PED28484,2025-10-01,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED28485,2025-10-01,Smartphones,Xiaomi Redmi Note 13,1,"1439,2",20,"1439,2",1350,"89,2",Marketplace (Mercado Livre),Nordeste,Boleto
+PED28488,2025-10-02,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED28491,2025-10-02,Acessórios,Fone Sony WH-1000XM5,2,"2374,05",5,"4748,1",3600,"1148,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED28513,2025-10-02,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Cartão de Crédito
+PED28562,2025-10-03,Acessórios,Webcam Logitech C920,1,"424,15",15,"424,15",320,"104,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED28572,2025-10-03,Tablets,Samsung Galaxy Tab S9,1,"4049,1",10,"4049,1",3500,"549,1",Marketplace (Mercado Livre),Sul,Cartão de Débito
+PED28606,2025-10-03,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Nordeste,Boleto
+PED28610,2025-10-03,Monitores,"Monitor Dell UltraSharp 24""",1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED28619,2025-10-03,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - SP,Sudeste,Cartão de Crédito
+PED28621,2025-10-04,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Amazon),Sul,Cartão de Crédito
+PED28630,2025-10-04,Notebooks,Notebook Lenovo IdeaPad 3,2,"2609,1",10,"5218,2",4600,"618,2",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED28652,2025-10-04,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED28683,2025-10-04,Tablets,iPad Air,2,5799,0,11598,9400,2198,Site Próprio,Sudeste,Cartão de Crédito
+PED28708,2025-10-05,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,Cartão de Crédito
+PED28722,2025-10-05,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED28773,2025-10-06,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Sudeste,PIX
+PED28787,2025-10-06,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sudeste,Cartão de Crédito
+PED28822,2025-10-07,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Nordeste,Cartão de Crédito
+PED28834,2025-10-07,Smartphones,Samsung Galaxy S24,1,"3439,2",20,"3439,2",3400,"39,2",Loja Física - RJ,Sul,Boleto
+PED28843,2025-10-07,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,PIX
+PED28852,2025-10-07,Acessórios,Teclado Mecânico HyperX,2,"639,2",20,"1278,4",1040,"238,4",Site Próprio,Sudeste,Cartão de Débito
+PED28869,2025-10-08,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Marketplace (Amazon),Sul,PIX
+PED28903,2025-10-08,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Amazon),Nordeste,Boleto
+PED28921,2025-10-09,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Marketplace (Amazon),Nordeste,Cartão de Débito
+PED28924,2025-10-09,Tablets,Samsung Galaxy Tab S9,1,"3599,2",20,"3599,2",3500,"99,2",Site Próprio,Sudeste,Cartão de Crédito
+PED28947,2025-10-09,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED28948,2025-10-09,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Sul,Cartão de Crédito
+PED28956,2025-10-09,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,PIX
+PED28969,2025-10-09,Notebooks,MacBook Air M2,2,8999,0,17998,14400,3598,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED28986,2025-10-10,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Nordeste,Cartão de Crédito
+PED28993,2025-10-10,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Marketplace (Amazon),Sudeste,Boleto
+PED28999,2025-10-10,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Sudeste,PIX
+PED29000,2025-10-10,Tablets,Xiaomi Pad 6,3,2299,0,6897,5250,1647,Marketplace (Mercado Livre),Sudeste,PIX
+PED29003,2025-10-10,Tablets,iPad Air,1,"4639,2",20,"4639,2",4700,"-60,8",Site Próprio,Sudeste,Cartão de Crédito
+PED29011,2025-10-10,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED29025,2025-10-10,Tablets,Samsung Galaxy Tab S9,1,"3599,2",20,"3599,2",3500,"99,2",Site Próprio,Nordeste,Cartão de Crédito
+PED29027,2025-10-10,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Centro-Oeste,Cartão de Débito
+PED29040,2025-10-10,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Nordeste,Cartão de Crédito
+PED29048,2025-10-11,Smartphones,Motorola Edge 50,1,"2124,15",15,"2124,15",1900,"224,15",Site Próprio,Sudeste,Cartão de Crédito
+PED29049,2025-10-11,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED29051,2025-10-11,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED29071,2025-10-11,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED29073,2025-10-11,Smartphones,Motorola Edge 50,2,"2124,15",15,"4248,3",3800,"448,3",Site Próprio,Sudeste,PIX
+PED29079,2025-10-11,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED29081,2025-10-11,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED29111,2025-10-12,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED29139,2025-10-12,Monitores,"Monitor LG 27"" 4K",1,"1869,15",15,"1869,15",1650,"219,15",Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED29142,2025-10-12,Acessórios,Webcam Logitech C920,2,499,0,998,640,358,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED29187,2025-10-13,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Nordeste,Cartão de Crédito
+PED29221,2025-10-14,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Boleto
+PED29225,2025-10-14,Tablets,Samsung Galaxy Tab S9,1,"4274,05",5,"4274,05",3500,"774,05",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED29242,2025-10-14,Notebooks,Notebook Dell Inspiron 15,1,"3324,05",5,"3324,05",2800,"524,05",Site Próprio,Nordeste,Cartão de Crédito
+PED29262,2025-10-15,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Norte,Cartão de Débito
+PED29278,2025-10-15,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED29304,2025-10-15,Smartphones,iPhone 15,1,"5224,05",5,"5224,05",4500,"724,05",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED29311,2025-10-15,Monitores,"Monitor LG 27"" 4K",1,"1759,2",20,"1759,2",1650,"109,2",Loja Física - RJ,Sudeste,PIX
+PED29321,2025-10-16,Acessórios,Headset HyperX Cloud,2,449,0,898,580,318,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED29326,2025-10-16,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sudeste,PIX
+PED29388,2025-10-17,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - RJ,Sul,Cartão de Crédito
+PED29395,2025-10-17,Notebooks,Notebook Dell Inspiron 15,2,"3149,1",10,"6298,2",5600,"698,2",Site Próprio,Nordeste,PIX
+PED29399,2025-10-17,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sul,Cartão de Crédito
+PED29435,2025-10-17,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED29445,2025-10-18,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Marketplace (Mercado Livre),Sudeste,PIX
+PED29462,2025-10-18,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - RJ,Centro-Oeste,Cartão de Crédito
+PED29483,2025-10-18,Notebooks,Notebook Lenovo IdeaPad 3,1,"2464,15",15,"2464,15",2300,"164,15",Loja Física - RJ,Nordeste,Boleto
+PED29490,2025-10-18,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Amazon),Sul,Cartão de Crédito
+PED29497,2025-10-18,Smartphones,Xiaomi Redmi Note 13,2,1799,0,3598,2700,898,Site Próprio,Sudeste,PIX
+PED29499,2025-10-18,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - SP,Sudeste,PIX
+PED29519,2025-10-19,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,PIX
+PED29526,2025-10-19,Smartphones,Xiaomi Redmi Note 13,1,"1439,2",20,"1439,2",1350,"89,2",Site Próprio,Sul,Boleto
+PED29550,2025-10-20,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Centro-Oeste,Cartão de Débito
+PED29551,2025-10-20,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED29621,2025-10-21,Acessórios,Teclado Mecânico HyperX,2,799,0,1598,1040,558,Site Próprio,Nordeste,Cartão de Crédito
+PED29637,2025-10-21,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED29652,2025-10-21,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Loja Física - RJ,Sul,Cartão de Crédito
+PED29664,2025-10-22,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,PIX
+PED29677,2025-10-22,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - RJ,Nordeste,PIX
+PED29684,2025-10-22,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Cartão de Crédito
+PED29696,2025-10-22,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED29702,2025-10-22,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Centro-Oeste,PIX
+PED29775,2025-10-24,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED29790,2025-10-24,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED29793,2025-10-24,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED29809,2025-10-24,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - SP,Centro-Oeste,Cartão de Crédito
+PED29819,2025-10-24,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Cartão de Débito
+PED29820,2025-10-24,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Marketplace (Mercado Livre),Norte,Boleto
+PED29822,2025-10-24,Tablets,iPad Air,3,5799,0,17397,14100,3297,Loja Física - SP,Sudeste,PIX
+PED29837,2025-10-25,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED29880,2025-10-25,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED29909,2025-10-26,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Marketplace (Amazon),Sudeste,Boleto
+PED29921,2025-10-26,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED29982,2025-10-27,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED29991,2025-10-28,Monitores,"Monitor LG 27"" 4K",1,"1759,2",20,"1759,2",1650,"109,2",Site Próprio,Sul,Boleto
+PED29999,2025-10-28,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED30000,2025-10-28,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sul,PIX
+PED30039,2025-10-28,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - RJ,Sudeste,Boleto
+PED30045,2025-10-29,Acessórios,Headset HyperX Cloud,2,"426,55",5,"853,1",580,"273,1",Loja Física - SP,Sudeste,Cartão de Crédito
+PED30070,2025-10-29,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Marketplace (Mercado Livre),Sudeste,PIX
+PED30072,2025-10-29,Tablets,iPad Air,3,5799,0,17397,14100,3297,Loja Física - SP,Sudeste,Cartão de Crédito
+PED30079,2025-10-29,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED30091,2025-10-29,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED30092,2025-10-30,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Cartão de Débito
+PED30124,2025-10-30,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED30127,2025-10-30,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,PIX
+PED30134,2025-10-30,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Sul,PIX
+PED30165,2025-10-31,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED30197,2025-10-31,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED30203,2025-10-31,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Boleto
+PED30217,2025-10-31,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED30283,2025-11-01,Smartphones,iPhone 15,1,"4674,15",15,"4674,15",4500,"174,15",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED30292,2025-11-01,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sudeste,PIX
+PED30346,2025-11-02,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,PIX
+PED30357,2025-11-02,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Amazon),Sul,Cartão de Crédito
+PED30395,2025-11-02,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Site Próprio,Sul,PIX
+PED30473,2025-11-03,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Loja Física - SP,Sul,Cartão de Crédito
+PED30476,2025-11-03,Acessórios,Mouse Logitech MX Master,1,"509,15",15,"509,15",380,"129,15",Loja Física - SP,Sudeste,PIX
+PED30496,2025-11-03,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,PIX
+PED30497,2025-11-03,Acessórios,Teclado Mecânico HyperX,1,"639,2",20,"639,2",520,"119,2",Site Próprio,Centro-Oeste,PIX
+PED30514,2025-11-04,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sul,PIX
+PED30548,2025-11-04,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Nordeste,PIX
+PED30553,2025-11-04,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,PIX
+PED30561,2025-11-04,Acessórios,Headset HyperX Cloud,2,"314,3",30,"628,6",580,"48,6",Site Próprio,Sudeste,Boleto
+PED30583,2025-11-04,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sul,PIX
+PED30600,2025-11-05,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED30605,2025-11-05,Tablets,Samsung Galaxy Tab S9,1,"3599,2",20,"3599,2",3500,"99,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED30614,2025-11-05,Acessórios,Teclado Mecânico HyperX,2,"599,25",25,"1198,5",1040,"158,5",Loja Física - RJ,Nordeste,PIX
+PED30625,2025-11-05,Tablets,Xiaomi Pad 6,1,"1954,15",15,"1954,15",1750,"204,15",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED30642,2025-11-05,Monitores,"Monitor Samsung Curvo 32""",1,"2464,15",15,"2464,15",2200,"264,15",Site Próprio,Sudeste,Cartão de Crédito
+PED30700,2025-11-06,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Amazon),Centro-Oeste,Boleto
+PED30714,2025-11-06,Acessórios,Fone Sony WH-1000XM5,1,"2124,15",15,"2124,15",1800,"324,15",Loja Física - SP,Centro-Oeste,Boleto
+PED30729,2025-11-06,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Nordeste,PIX
+PED30730,2025-11-06,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED30763,2025-11-07,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Loja Física - SP,Centro-Oeste,Boleto
+PED30772,2025-11-07,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sul,Cartão de Crédito
+PED30778,2025-11-07,Monitores,"Monitor LG 27"" 4K",3,2199,0,6597,4950,1647,Marketplace (Amazon),Sudeste,PIX
+PED30783,2025-11-07,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED30819,2025-11-07,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - SP,Sudeste,Cartão de Crédito
+PED30822,2025-11-07,Smartphones,iPhone 15,2,"3849,3",30,"7698,6",9000,"-1301,4",Site Próprio,Sul,Cartão de Débito
+PED30826,2025-11-07,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Loja Física - SP,Sudeste,Cartão de Crédito
+PED30833,2025-11-07,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED30846,2025-11-07,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Cartão de Crédito
+PED30848,2025-11-07,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Norte,Cartão de Crédito
+PED30894,2025-11-08,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - SP,Nordeste,Cartão de Crédito
+PED30896,2025-11-08,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED30900,2025-11-08,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - SP,Norte,Cartão de Crédito
+PED30929,2025-11-08,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED30938,2025-11-08,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Loja Física - RJ,Sudeste,PIX
+PED30966,2025-11-08,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Sudeste,Cartão de Crédito
+PED30988,2025-11-08,Tablets,Samsung Galaxy Tab S9,1,"3374,25",25,"3374,25",3500,"-125,75",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED30999,2025-11-09,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED31012,2025-11-09,Acessórios,Fone Sony WH-1000XM5,1,"1874,25",25,"1874,25",1800,"74,25",Marketplace (Amazon),Norte,Boleto
+PED31027,2025-11-09,Acessórios,Headset HyperX Cloud,2,449,0,898,580,318,Site Próprio,Sudeste,Cartão de Crédito
+PED31057,2025-11-09,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED31061,2025-11-10,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - RJ,Sudeste,Boleto
+PED31085,2025-11-10,Acessórios,Mouse Logitech MX Master,1,"479,2",20,"479,2",380,"99,2",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED31091,2025-11-10,Notebooks,MacBook Air M2,1,"7199,2",20,"7199,2",7200,"-0,8",Loja Física - SP,Sul,Cartão de Crédito
+PED31099,2025-11-10,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Site Próprio,Sudeste,Cartão de Crédito
+PED31103,2025-11-10,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED31130,2025-11-10,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - SP,Sudeste,Boleto
+PED31145,2025-11-11,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED31152,2025-11-11,Notebooks,MacBook Air M2,2,8999,0,17998,14400,3598,Site Próprio,Sudeste,PIX
+PED31158,2025-11-11,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED31185,2025-11-11,Smartphones,Xiaomi Redmi Note 13,1,"1349,25",25,"1349,25",1350,"-0,75",Site Próprio,Centro-Oeste,Boleto
+PED31188,2025-11-11,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Mercado Livre),Norte,Boleto
+PED31197,2025-11-11,Notebooks,MacBook Air M2,1,"7649,15",15,"7649,15",7200,"449,15",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED31209,2025-11-12,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sul,Cartão de Crédito
+PED31227,2025-11-12,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED31228,2025-11-12,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED31232,2025-11-12,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Cartão de Débito
+PED31241,2025-11-12,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Marketplace (Amazon),Sul,Cartão de Crédito
+PED31321,2025-11-13,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - RJ,Norte,Cartão de Crédito
+PED31344,2025-11-13,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED31352,2025-11-13,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Norte,Cartão de Crédito
+PED31394,2025-11-14,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Nordeste,Cartão de Crédito
+PED31409,2025-11-14,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sul,Cartão de Crédito
+PED31418,2025-11-14,Notebooks,Notebook Lenovo IdeaPad 3,1,"2174,25",25,"2174,25",2300,"-125,75",Loja Física - SP,Sudeste,PIX
+PED31419,2025-11-14,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED31443,2025-11-14,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Marketplace (Amazon),Nordeste,PIX
+PED31498,2025-11-15,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Loja Física - SP,Nordeste,Cartão de Crédito
+PED31508,2025-11-15,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - RJ,Sul,Cartão de Débito
+PED31510,2025-11-15,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED31514,2025-11-15,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED31517,2025-11-15,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Centro-Oeste,PIX
+PED31580,2025-11-15,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - SP,Norte,PIX
+PED31612,2025-11-16,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED31613,2025-11-16,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,PIX
+PED31615,2025-11-16,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Nordeste,PIX
+PED31661,2025-11-17,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sul,Cartão de Débito
+PED31679,2025-11-17,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Boleto
+PED31698,2025-11-17,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Centro-Oeste,Cartão de Débito
+PED31712,2025-11-17,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED31719,2025-11-17,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED31725,2025-11-17,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED31744,2025-11-17,Notebooks,Notebook Dell Inspiron 15,3,"2449,3",30,"7347,9",8400,"-1052,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED31795,2025-11-18,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED31814,2025-11-18,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Sudeste,PIX
+PED31821,2025-11-18,Notebooks,Notebook Acer Aspire 5,1,"2399,25",25,"2399,25",2500,"-100,75",Marketplace (Amazon),Sul,Cartão de Crédito
+PED31841,2025-11-19,Tablets,iPad Air,2,5799,0,11598,9400,2198,Site Próprio,Sudeste,Cartão de Crédito
+PED31844,2025-11-19,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sul,PIX
+PED31851,2025-11-19,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Nordeste,Cartão de Crédito
+PED31852,2025-11-19,Notebooks,Notebook Dell Inspiron 15,1,"2624,25",25,"2624,25",2800,"-175,75",Site Próprio,Sudeste,Cartão de Crédito
+PED31865,2025-11-19,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED31883,2025-11-19,Notebooks,Notebook Lenovo IdeaPad 3,2,2899,0,5798,4600,1198,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED31917,2025-11-20,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Norte,Cartão de Débito
+PED31942,2025-11-20,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED31949,2025-11-20,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sul,PIX
+PED31969,2025-11-20,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED31979,2025-11-20,Smartphones,iPhone 15,1,"4124,25",25,"4124,25",4500,"-375,75",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED31994,2025-11-20,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Nordeste,PIX
+PED32001,2025-11-21,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Boleto
+PED32039,2025-11-21,Monitores,"Monitor Dell UltraSharp 24""",3,"1349,25",25,"4047,75",4050,"-2,25",Site Próprio,Sudeste,Cartão de Crédito
+PED32073,2025-11-21,Acessórios,Webcam Logitech C920,1,"399,2",20,"399,2",320,"79,2",Site Próprio,Nordeste,Cartão de Débito
+PED32087,2025-11-21,Notebooks,MacBook Air M2,1,"6299,3",30,"6299,3",7200,"-900,7",Site Próprio,Sul,Cartão de Crédito
+PED32094,2025-11-21,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Centro-Oeste,Cartão de Crédito
+PED32133,2025-11-22,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - RJ,Norte,Boleto
+PED32135,2025-11-22,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED32140,2025-11-22,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Norte,Boleto
+PED32141,2025-11-22,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,PIX
+PED32153,2025-11-22,Tablets,Samsung Galaxy Tab S9,3,4499,0,13497,10500,2997,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED32166,2025-11-22,Smartphones,Xiaomi Redmi Note 13,1,"1439,2",20,"1439,2",1350,"89,2",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED32175,2025-11-22,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED32185,2025-11-22,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED32209,2025-11-23,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED32221,2025-11-23,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Site Próprio,Sudeste,Cartão de Crédito
+PED32227,2025-11-23,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Norte,Cartão de Crédito
+PED32228,2025-11-23,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Mercado Livre),Nordeste,PIX
+PED32244,2025-11-23,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED32263,2025-11-23,Notebooks,Notebook Dell Inspiron 15,1,"2624,25",25,"2624,25",2800,"-175,75",Marketplace (Mercado Livre),Nordeste,PIX
+PED32267,2025-11-23,Monitores,"Monitor Samsung Curvo 32""",1,"2319,2",20,"2319,2",2200,"119,2",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED32268,2025-11-23,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED32283,2025-11-24,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED32288,2025-11-24,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sudeste,Boleto
+PED32290,2025-11-24,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Nordeste,PIX
+PED32329,2025-11-24,Acessórios,Headset HyperX Cloud,1,"359,2",20,"359,2",290,"69,2",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED32331,2025-11-24,Monitores,"Monitor LG 27"" 4K",1,"1759,2",20,"1759,2",1650,"109,2",Loja Física - RJ,Centro-Oeste,Cartão de Débito
+PED32333,2025-11-24,Acessórios,Teclado Mecânico HyperX,1,"639,2",20,"639,2",520,"119,2",Loja Física - SP,Sudeste,Cartão de Crédito
+PED32345,2025-11-24,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sul,PIX
+PED32348,2025-11-24,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Sudeste,PIX
+PED32349,2025-11-24,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED32363,2025-11-25,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Norte,PIX
+PED32365,2025-11-25,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Sul,PIX
+PED32368,2025-11-25,Notebooks,Notebook Acer Aspire 5,1,"2559,2",20,"2559,2",2500,"59,2",Site Próprio,Sudeste,PIX
+PED32384,2025-11-25,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED32385,2025-11-25,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED32391,2025-11-25,Smartphones,iPhone 15,2,5499,0,10998,9000,1998,Loja Física - RJ,Sul,Cartão de Crédito
+PED32398,2025-11-25,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Sudeste,PIX
+PED32407,2025-11-25,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sul,PIX
+PED32412,2025-11-25,Notebooks,Notebook Lenovo IdeaPad 3,1,"2174,25",25,"2174,25",2300,"-125,75",Site Próprio,Sul,Cartão de Crédito
+PED32422,2025-11-25,Tablets,iPad Air,2,5799,0,11598,9400,2198,Marketplace (Amazon),Nordeste,Boleto
+PED32427,2025-11-25,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,PIX
+PED32469,2025-11-26,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Sul,PIX
+PED32473,2025-11-26,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED32514,2025-11-26,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Sul,Cartão de Crédito
+PED32515,2025-11-26,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Nordeste,Cartão de Crédito
+PED32538,2025-11-27,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Sudeste,Cartão de Crédito
+PED32547,2025-11-27,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED32565,2025-11-27,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED32567,2025-11-27,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED32569,2025-11-27,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED32594,2025-11-27,Acessórios,Teclado Mecânico HyperX,2,799,0,1598,1040,558,Site Próprio,Sudeste,PIX
+PED32622,2025-11-28,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED32629,2025-11-28,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Crédito
+PED32632,2025-11-28,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sul,Cartão de Débito
+PED32676,2025-11-28,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Norte,Cartão de Crédito
+PED32683,2025-11-28,Monitores,"Monitor Dell UltraSharp 24""",1,"1259,3",30,"1259,3",1350,"-90,7",Marketplace (Mercado Livre),Sudeste,PIX
+PED32685,2025-11-28,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - RJ,Centro-Oeste,Boleto
+PED32692,2025-11-28,Acessórios,Headset HyperX Cloud,1,"381,65",15,"381,65",290,"91,65",Loja Física - RJ,Norte,PIX
+PED32698,2025-11-28,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Centro-Oeste,Cartão de Débito
+PED32714,2025-11-28,Notebooks,Notebook Acer Aspire 5,1,"2239,3",30,"2239,3",2500,"-260,7",Loja Física - SP,Norte,Boleto
+PED32717,2025-11-28,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED32754,2025-11-29,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED32769,2025-11-29,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Sudeste,PIX
+PED32808,2025-11-29,Monitores,"Monitor Dell UltraSharp 24""",2,1799,0,3598,2700,898,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED32811,2025-11-29,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Centro-Oeste,Boleto
+PED32820,2025-11-29,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Sul,Boleto
+PED32821,2025-11-29,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Marketplace (Amazon),Sudeste,PIX
+PED32847,2025-11-30,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED32851,2025-11-30,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Nordeste,Cartão de Crédito
+PED32921,2025-12-01,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - RJ,Sudeste,Boleto
+PED32927,2025-12-01,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Amazon),Sudeste,Boleto
+PED32954,2025-12-01,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Site Próprio,Nordeste,Cartão de Crédito
+PED32970,2025-12-01,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Loja Física - SP,Centro-Oeste,PIX
+PED32977,2025-12-01,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Sudeste,Cartão de Crédito
+PED32993,2025-12-02,Notebooks,Notebook Dell Inspiron 15,1,"2974,15",15,"2974,15",2800,"174,15",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED33014,2025-12-02,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Marketplace (Amazon),Nordeste,PIX
+PED33023,2025-12-02,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED33037,2025-12-02,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED33049,2025-12-02,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Site Próprio,Sul,Cartão de Crédito
+PED33141,2025-12-04,Acessórios,Teclado Mecânico HyperX,1,"679,15",15,"679,15",520,"159,15",Marketplace (Mercado Livre),Centro-Oeste,PIX
+PED33169,2025-12-04,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED33209,2025-12-04,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Amazon),Sul,PIX
+PED33218,2025-12-05,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED33225,2025-12-05,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Sudeste,Cartão de Crédito
+PED33233,2025-12-05,Tablets,iPad Air,2,5799,0,11598,9400,2198,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED33242,2025-12-05,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Boleto
+PED33245,2025-12-05,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED33271,2025-12-05,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED33330,2025-12-06,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Nordeste,Boleto
+PED33341,2025-12-06,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Site Próprio,Sul,Cartão de Crédito
+PED33351,2025-12-06,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - SP,Sudeste,PIX
+PED33362,2025-12-06,Smartphones,iPhone 15,1,"4949,1",10,"4949,1",4500,"449,1",Marketplace (Amazon),Centro-Oeste,Boleto
+PED33373,2025-12-06,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Amazon),Sul,PIX
+PED33377,2025-12-06,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Sul,Cartão de Crédito
+PED33379,2025-12-06,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - RJ,Norte,Cartão de Crédito
+PED33429,2025-12-07,Monitores,"Monitor LG 27"" 4K",1,"1869,15",15,"1869,15",1650,"219,15",Site Próprio,Nordeste,PIX
+PED33452,2025-12-07,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,PIX
+PED33517,2025-12-08,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sul,Cartão de Crédito
+PED33580,2025-12-09,Notebooks,Notebook Dell Inspiron 15,2,3499,0,6998,5600,1398,Site Próprio,Sudeste,Cartão de Crédito
+PED33583,2025-12-09,Smartphones,Motorola Edge 50,1,"2374,05",5,"2374,05",1900,"474,05",Site Próprio,Sudeste,PIX
+PED33605,2025-12-09,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Site Próprio,Centro-Oeste,PIX
+PED33607,2025-12-09,Tablets,iPad Air,1,5799,0,5799,4700,1099,Loja Física - SP,Sudeste,Cartão de Crédito
+PED33610,2025-12-09,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sul,PIX
+PED33616,2025-12-09,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED33635,2025-12-10,Tablets,Xiaomi Pad 6,2,2299,0,4598,3500,1098,Loja Física - SP,Sul,Boleto
+PED33654,2025-12-10,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Nordeste,Cartão de Crédito
+PED33673,2025-12-10,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sudeste,Cartão de Crédito
+PED33719,2025-12-11,Tablets,iPad Air,2,5799,0,11598,9400,2198,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED33756,2025-12-11,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Loja Física - SP,Sudeste,Cartão de Crédito
+PED33810,2025-12-12,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED33844,2025-12-12,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Marketplace (Mercado Livre),Norte,Cartão de Crédito
+PED33849,2025-12-12,Smartphones,Xiaomi Redmi Note 13,2,1799,0,3598,2700,898,Marketplace (Amazon),Sudeste,PIX
+PED33856,2025-12-12,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED33859,2025-12-12,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sul,Cartão de Crédito
+PED33862,2025-12-12,Monitores,"Monitor Dell UltraSharp 24""",2,"1619,1",10,"3238,2",2700,"538,2",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED33879,2025-12-12,Acessórios,Fone Sony WH-1000XM5,1,"2374,05",5,"2374,05",1800,"574,05",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED33974,2025-12-13,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Norte,Cartão de Crédito
+PED34015,2025-12-14,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED34022,2025-12-14,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED34037,2025-12-14,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,PIX
+PED34048,2025-12-14,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Site Próprio,Nordeste,Cartão de Crédito
+PED34050,2025-12-14,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Site Próprio,Sudeste,Boleto
+PED34067,2025-12-15,Smartphones,Xiaomi Redmi Note 13,1,"1709,05",5,"1709,05",1350,"359,05",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED34087,2025-12-15,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED34098,2025-12-15,Tablets,Samsung Galaxy Tab S9,2,"4274,05",5,"8548,1",7000,"1548,1",Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED34130,2025-12-15,Acessórios,Fone Sony WH-1000XM5,1,"2374,05",5,"2374,05",1800,"574,05",Site Próprio,Norte,Boleto
+PED34131,2025-12-15,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Nordeste,Boleto
+PED34137,2025-12-15,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Sul,Cartão de Crédito
+PED34138,2025-12-15,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Site Próprio,Sul,Cartão de Crédito
+PED34178,2025-12-16,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Marketplace (Amazon),Sudeste,Cartão de Débito
+PED34179,2025-12-16,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED34185,2025-12-16,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED34196,2025-12-16,Smartphones,iPhone 15,1,"5224,05",5,"5224,05",4500,"724,05",Site Próprio,Sul,Cartão de Débito
+PED34198,2025-12-16,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED34221,2025-12-16,Tablets,Xiaomi Pad 6,1,"2069,1",10,"2069,1",1750,"319,1",Site Próprio,Norte,PIX
+PED34225,2025-12-16,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED34262,2025-12-17,Monitores,"Monitor Samsung Curvo 32""",1,"2319,2",20,"2319,2",2200,"119,2",Marketplace (Amazon),Sul,Boleto
+PED34267,2025-12-17,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Nordeste,Boleto
+PED34271,2025-12-17,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Centro-Oeste,Cartão de Crédito
+PED34280,2025-12-17,Notebooks,MacBook Air M2,2,8999,0,17998,14400,3598,Site Próprio,Sudeste,Cartão de Crédito
+PED34282,2025-12-17,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Boleto
+PED34296,2025-12-17,Tablets,iPad Air,1,"4929,15",15,"4929,15",4700,"229,15",Marketplace (Mercado Livre),Sudeste,Boleto
+PED34297,2025-12-17,Smartphones,Motorola Edge 50,2,2499,0,4998,3800,1198,Site Próprio,Nordeste,Boleto
+PED34318,2025-12-18,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Site Próprio,Sudeste,Cartão de Crédito
+PED34320,2025-12-18,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Site Próprio,Nordeste,Cartão de Crédito
+PED34329,2025-12-18,Acessórios,Mouse Logitech MX Master,1,"509,15",15,"509,15",380,"129,15",Loja Física - RJ,Sul,PIX
+PED34331,2025-12-18,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED34348,2025-12-18,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Site Próprio,Sudeste,Cartão de Crédito
+PED34370,2025-12-18,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED34373,2025-12-18,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Sul,Cartão de Crédito
+PED34381,2025-12-18,Tablets,Samsung Galaxy Tab S9,2,"4274,05",5,"8548,1",7000,"1548,1",Site Próprio,Centro-Oeste,Cartão de Crédito
+PED34388,2025-12-19,Monitores,"Monitor Samsung Curvo 32""",1,"2319,2",20,"2319,2",2200,"119,2",Marketplace (Mercado Livre),Sudeste,Boleto
+PED34406,2025-12-19,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Marketplace (Mercado Livre),Norte,PIX
+PED34420,2025-12-19,Tablets,iPad Air,1,5799,0,5799,4700,1099,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED34438,2025-12-19,Notebooks,Notebook Lenovo IdeaPad 3,1,"2319,2",20,"2319,2",2300,"19,2",Site Próprio,Sudeste,Cartão de Crédito
+PED34444,2025-12-19,Tablets,Samsung Galaxy Tab S9,1,"3599,2",20,"3599,2",3500,"99,2",Site Próprio,Sudeste,Boleto
+PED34450,2025-12-19,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Norte,Cartão de Crédito
+PED34468,2025-12-19,Acessórios,Fone Sony WH-1000XM5,2,"1999,2",20,"3998,4",3600,"398,4",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED34479,2025-12-19,Smartphones,Motorola Edge 50,1,2499,0,2499,1900,599,Site Próprio,Sudeste,Cartão de Crédito
+PED34480,2025-12-19,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED34494,2025-12-20,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Loja Física - SP,Centro-Oeste,PIX
+PED34498,2025-12-20,Tablets,Samsung Galaxy Tab S9,2,4499,0,8998,7000,1998,Site Próprio,Sul,Boleto
+PED34499,2025-12-20,Monitores,"Monitor Dell UltraSharp 24""",1,"1529,15",15,"1529,15",1350,"179,15",Site Próprio,Nordeste,Cartão de Débito
+PED34506,2025-12-20,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,Cartão de Crédito
+PED34530,2025-12-20,Acessórios,Webcam Logitech C920,1,"399,2",20,"399,2",320,"79,2",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED34535,2025-12-20,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sudeste,Cartão de Débito
+PED34573,2025-12-20,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,Cartão de Crédito
+PED34574,2025-12-20,Acessórios,Teclado Mecânico HyperX,3,799,0,2397,1560,837,Site Próprio,Centro-Oeste,PIX
+PED34588,2025-12-21,Acessórios,Teclado Mecânico HyperX,2,"759,05",5,"1518,1",1040,"478,1",Site Próprio,Sudeste,Boleto
+PED34594,2025-12-21,Notebooks,Notebook Acer Aspire 5,1,"3039,05",5,"3039,05",2500,"539,05",Marketplace (Mercado Livre),Sudeste,PIX
+PED34631,2025-12-21,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Nordeste,Cartão de Crédito
+PED34639,2025-12-21,Notebooks,Notebook Lenovo IdeaPad 3,1,2899,0,2899,2300,599,Site Próprio,Sudeste,Cartão de Crédito
+PED34640,2025-12-21,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Sudeste,PIX
+PED34658,2025-12-21,Monitores,"Monitor LG 27"" 4K",1,"1979,1",10,"1979,1",1650,"329,1",Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED34661,2025-12-21,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Site Próprio,Sudeste,Cartão de Crédito
+PED34669,2025-12-22,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Marketplace (Amazon),Sul,PIX
+PED34672,2025-12-22,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Marketplace (Amazon),Sudeste,Boleto
+PED34675,2025-12-22,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED34683,2025-12-22,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Loja Física - RJ,Nordeste,Cartão de Crédito
+PED34708,2025-12-22,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Nordeste,Cartão de Crédito
+PED34736,2025-12-22,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Site Próprio,Norte,PIX
+PED34748,2025-12-22,Monitores,"Monitor LG 27"" 4K",1,2199,0,2199,1650,549,Marketplace (Mercado Livre),Sudeste,PIX
+PED34786,2025-12-23,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED34794,2025-12-23,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sul,Cartão de Crédito
+PED34834,2025-12-23,Acessórios,Teclado Mecânico HyperX,2,799,0,1598,1040,558,Site Próprio,Sudeste,Cartão de Crédito
+PED34841,2025-12-24,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED34851,2025-12-24,Monitores,"Monitor LG 27"" 4K",1,"2089,05",5,"2089,05",1650,"439,05",Site Próprio,Sudeste,Boleto
+PED34856,2025-12-24,Acessórios,Fone Sony WH-1000XM5,2,2499,0,4998,3600,1398,Marketplace (Mercado Livre),Sul,PIX
+PED34865,2025-12-24,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED34881,2025-12-24,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Loja Física - SP,Sudeste,Cartão de Crédito
+PED34884,2025-12-24,Acessórios,Teclado Mecânico HyperX,1,799,0,799,520,279,Loja Física - RJ,Norte,Cartão de Crédito
+PED34891,2025-12-24,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Site Próprio,Sudeste,PIX
+PED34903,2025-12-24,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED34910,2025-12-25,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Marketplace (Amazon),Nordeste,Cartão de Crédito
+PED34930,2025-12-25,Acessórios,Mouse Logitech MX Master,2,"569,05",5,"1138,1",760,"378,1",Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED35043,2025-12-26,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Centro-Oeste,Cartão de Crédito
+PED35045,2025-12-26,Monitores,"Monitor Samsung Curvo 32""",1,"2464,15",15,"2464,15",2200,"264,15",Loja Física - SP,Sudeste,Cartão de Crédito
+PED35078,2025-12-26,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Loja Física - SP,Nordeste,Cartão de Crédito
+PED35079,2025-12-26,Tablets,Samsung Galaxy Tab S9,1,"4274,05",5,"4274,05",3500,"774,05",Marketplace (Amazon),Sudeste,PIX
+PED35101,2025-12-27,Smartphones,Samsung Galaxy S24,1,"3654,15",15,"3654,15",3400,"254,15",Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED35117,2025-12-27,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED35127,2025-12-27,Monitores,"Monitor Dell UltraSharp 24""",1,1799,0,1799,1350,449,Site Próprio,Sudeste,PIX
+PED35130,2025-12-27,Tablets,iPad Air,1,5799,0,5799,4700,1099,Site Próprio,Sudeste,Cartão de Crédito
+PED35153,2025-12-27,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Marketplace (Amazon),Norte,PIX
+PED35158,2025-12-27,Tablets,Xiaomi Pad 6,1,"1839,2",20,"1839,2",1750,"89,2",Loja Física - RJ,Sudeste,Boleto
+PED35181,2025-12-27,Acessórios,Teclado Mecânico HyperX,2,"719,1",10,"1438,2",1040,"398,2",Loja Física - SP,Sudeste,Boleto
+PED35191,2025-12-27,Smartphones,Samsung Galaxy S24,1,4299,0,4299,3400,899,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED35196,2025-12-27,Smartphones,Xiaomi Redmi Note 13,1,"1619,1",10,"1619,1",1350,"269,1",Site Próprio,Sudeste,Cartão de Crédito
+PED35201,2025-12-28,Notebooks,MacBook Air M2,1,8999,0,8999,7200,1799,Marketplace (Amazon),Norte,Cartão de Crédito
+PED35208,2025-12-28,Acessórios,Headset HyperX Cloud,1,"426,55",5,"426,55",290,"136,55",Loja Física - RJ,Centro-Oeste,Cartão de Crédito
+PED35215,2025-12-28,Acessórios,Mouse Logitech MX Master,2,599,0,1198,760,438,Marketplace (Mercado Livre),Sudeste,Cartão de Crédito
+PED35221,2025-12-28,Acessórios,Fone Sony WH-1000XM5,1,2499,0,2499,1800,699,Site Próprio,Sul,Cartão de Crédito
+PED35223,2025-12-28,Monitores,"Monitor Samsung Curvo 32""",1,2899,0,2899,2200,699,Site Próprio,Nordeste,Cartão de Crédito
+PED35224,2025-12-28,Tablets,Samsung Galaxy Tab S9,1,4499,0,4499,3500,999,Marketplace (Mercado Livre),Sudeste,PIX
+PED35268,2025-12-29,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Loja Física - SP,Sudeste,Cartão de Débito
+PED35278,2025-12-29,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sudeste,Cartão de Crédito
+PED35283,2025-12-29,Monitores,"Monitor LG 27"" 4K",2,2199,0,4398,3300,1098,Site Próprio,Norte,Cartão de Débito
+PED35284,2025-12-29,Smartphones,Motorola Edge 50,1,"2249,1",10,"2249,1",1900,"349,1",Marketplace (Mercado Livre),Sudeste,PIX
+PED35301,2025-12-29,Smartphones,Samsung Galaxy S24,2,4299,0,8598,6800,1798,Site Próprio,Nordeste,Cartão de Crédito
+PED35305,2025-12-29,Acessórios,Headset HyperX Cloud,1,449,0,449,290,159,Site Próprio,Sul,Cartão de Crédito
+PED35325,2025-12-29,Notebooks,Notebook Acer Aspire 5,1,"2879,1",10,"2879,1",2500,"379,1",Marketplace (Mercado Livre),Norte,Boleto
+PED35331,2025-12-29,Smartphones,iPhone 15,1,5499,0,5499,4500,999,Loja Física - SP,Sul,PIX
+PED35350,2025-12-30,Notebooks,Notebook Dell Inspiron 15,1,3499,0,3499,2800,699,Marketplace (Amazon),Sudeste,Cartão de Crédito
+PED35391,2025-12-30,Notebooks,Notebook Acer Aspire 5,2,3199,0,6398,5000,1398,Site Próprio,Sudeste,Cartão de Débito
+PED35403,2025-12-30,Acessórios,Mouse Logitech MX Master,1,599,0,599,380,219,Marketplace (Amazon),Nordeste,PIX
+PED35415,2025-12-30,Acessórios,Headset HyperX Cloud,2,"426,55",5,"853,1",580,"273,1",Site Próprio,Sudeste,Cartão de Crédito
+PED35420,2025-12-30,Smartphones,Samsung Galaxy S24,1,"3654,15",15,"3654,15",3400,"254,15",Marketplace (Mercado Livre),Nordeste,Cartão de Crédito
+PED35443,2025-12-31,Acessórios,Webcam Logitech C920,1,499,0,499,320,179,Site Próprio,Nordeste,Cartão de Crédito
+PED35474,2025-12-31,Smartphones,Xiaomi Redmi Note 13,1,1799,0,1799,1350,449,Loja Física - SP,Nordeste,Boleto
+PED35482,2025-12-31,Tablets,Xiaomi Pad 6,1,2299,0,2299,1750,549,Loja Física - RJ,Sudeste,Cartão de Crédito
+PED35500,2025-12-31,Notebooks,Notebook Acer Aspire 5,1,3199,0,3199,2500,699,Site Próprio,Sudeste,Cartão de Crédito
