@@ -22,8 +22,8 @@
 
 
 # Arquivos
-- 'data/techstore.csv': base de dados utilizada
-- 'desafio02.ipynb': notebook com a análise completa
-- 'requirements.txt': bibliotecas necessárias para rodar o notebook
+- `data/techstore.csv`: base de dados utilizada
+- `desafio02.ipynb`: notebook com a análise completa
+- `requirements.txt`: bibliotecas necessárias para rodar o notebook
 
 
