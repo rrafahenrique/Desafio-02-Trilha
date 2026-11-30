@@ -5,10 +5,9 @@ O dataset escolhido é de uma loja de eletrônicos fictícia, o objetivo é anal
 
 # Perguntas
 1. **Como foi o desempenho das vendas ao longo do ano de 2025?**
-2. **Como doi o desempenho das vendas nos meses de Novembro e Dezembro?**
-3. **Qual foi o Faturamento, Lucro, Margem de Lucro de 2025?**
-4. **Qual foi o top 10 produtos mais vendidos?**
-5. **Qual canal de vendas teve melhor desempenho?**
+2. **Como foi o desempenho das vendas nos meses de Novembro e Dezembro?**
+3. **Qual foi o Faturamento, Lucro, Ticket Médio de 2025?**
+4. **Qual canal de vendas teve melhor desempenho?**
 
 # Arquivos
 - `data/techstore.csv`: base de dados utilizada
@@ -43,7 +42,28 @@ O dataset escolhido é de uma loja de eletrônicos fictícia, o objetivo é anal
 
 # Conclusões do Projeto
 
+## Respostas das Perguntas.
 
+1. **Como foi o desempenho das vendas ao longo do ano de 2025?**
+
+Ao longo do ano, foi possível observar oscilações na quantidade de vendas. Nos dois primeiros meses, janeiro e fevereiro, foram registrados os menores volumes de vendas. A partir de março, observa-se uma tendência de crescimento, que se mantém até agosto. Entretanto, novembro e dezembro apresentam os maiores volumes de vendas do ano.
+
+2. **Como foi o desempenho das vendas nos meses de Novembro e Dezembro?**
+
+Novembro e dezembro apresentam os maiores volumes de vendas do ano, possivelmente influenciados por eventos comerciais sazonais, como a Black Friday e o Natal.
+
+3. **Qual foi o Faturamento, Lucro, Ticket Médio de 2025?**
+
+Janeiro e fevereiro apresentam os menores faturamentos do período, enquanto novembro e dezembro registram os maiores resultados. Esse comportamento também é observado no lucro, embora dezembro tenha apresentado o maior valor, superando novembro. Em relação ao ticket médio, nota-se uma oscilação moderada durante o ano. 
+
+4. **Qual canal de vendas teve melhor desempenho?**
+
+Resultados mostraram que vendas online tiveram melhor desempenho se comparado com as lojas físicas
+
+## Conclusão do Teste de Hipótese
+Apartir do **teste t de Welch** foi possível verificar que existe diferença estatisticamente significatia no faturamento médio mensal entre o primeiro e o segundo semestre de 2025. O **teste estatístico apresentou valor-p de 0,0143**, inferior ao nível de significância estabelecido de 5%. Dessa forma, **rejeitou-se a hipótese nula**, indicando evidências estatísticas de diferença entre os faturamentos médios mensais dos dois semestres.
+
+Conclui-se que o segundo semestre apresentou desempenho financeiro superior ao primeiro, com faturamento médio mensal aproximadamente 48,33% maior.
 
 
 
